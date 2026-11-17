@@ -1,11 +1,11 @@
 {
   "name": "Samba Surf Shop and School",
   "short_name": "Samba",
-  "description": "Samba Surf Shop and School in Taghazout.",
+  "description": "Surf school and surf shop in Taghazout, Morocco.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f0f5d5",
-  "theme_color": "#bf5300",
+  "background_color": "#FFFAF0",
+  "theme_color": "#14110F",
   "icons": [
     {
       "src": "/images/fav/samba-fav-192x192.png",

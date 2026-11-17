@@ -1,1109 +1,207 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Private Surf Lessons in Taghazout | Samba Surf School</title>
-<meta name="description" content="Book private surf lessons in Taghazout with Samba Surf School. Enjoy personalized instruction, friendly local surf instructors and equipment included. All levels welcome!">    
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
-
-            <!-- favicons-->
-
-    <!-- Modern SVG favicon (used by Chrome, Brave, Firefox, Edge) -->
-    <link rel="icon" type="image/svg+xml" href="../images/fav/samba-fav-32x32.svg">
-    <!-- PNG fallbacks (Safari, iOS, older browsers) -->
-    <link rel="icon" type="image/png" sizes="32x32" href="../images/fav/samba-fav-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="../images/fav/samba-fav-16x16.png">
-
-    <!-- Apple iOS icon (MUST be PNG — use 192x192 or 180x180) -->
-    <link rel="apple-touch-icon" sizes="180x180" href="../images/fav/samba-fav-192x192.png">
-    <!-- Android/Chrome icons via manifest -->
-    <link rel="manifest" href="../images/fav/site.webmanifest">
-    
-    <link rel="preload" as="image" href="../images/open-group-session/22.webp">
-
-    <script defer src="https://kit.fontawesome.com/a9f1589d69.js" crossorigin="anonymous"></script>
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Icons (Lucide) -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-
-        <link rel="stylesheet"  href="../css/style.css">
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        marker: ['Permanent Marker', 'cursive'],
-                    },
-                    colors: {
-                        primary: '#bf5300', 
-                        'primary-dark': '#a64900',
-                        secondary: '#f3f4f6',
-                        foreground: '#1f2937',
-                    },
-                    boxShadow: {
-                        'soft': '0 20px 40px -15px rgba(0,0,0,0.1)',
-                        'card': '0 0 0 1px rgba(0,0,0,0.03), 0 2px 8px rgba(0,0,0,0.04)',
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        /* Prevent FOUC */
-        html { opacity: 0; transition: opacity 0.3s ease-in; }
-        html.loaded { opacity: 1; }
-
-        .text-shadow { text-shadow: 0 4px 12px rgba(0,0,0,0.5); }
-        
-        /* Custom List Bullets */
-        .check-list li { position: relative; padding-left: 2rem; margin-bottom: 0.75rem; }
-        .check-list li::before {
-            content: "";
-            position: absolute; left: 0; top: 0.25rem;
-            width: 1.25rem; height: 1.25rem;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23bf5300' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'%3E%3C/polyline%3E%3C/svg%3E");
-            background-size: cover;
-        }
-        
-        .cross-list li { position: relative; padding-left: 2rem; margin-bottom: 0.75rem; color: #6b7280; }
-        .cross-list li::before {
-            content: "";
-            position: absolute; left: 0; top: 0.25rem;
-            width: 1.25rem; height: 1.25rem;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ef4444' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='18' y1='6' x2='6' y2='18'%3E%3C/line%3E%3Cline x1='6' y1='6' x2='18' y2='18'%3E%3C/line%3E%3C/svg%3E");
-            background-size: cover;
-        }
-
-        /* Hide Scrollbar for Gallery */
-        .no-scrollbar::-webkit-scrollbar { display: none; }
-        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
-        .flex, [class*="flex-"] {
-    overflow: visible !important;
-}
-@media (max-width: 768px) {
-  .wa__popup_chat_box {
-    bottom: 160px;
-  }
-  .wa__btn_popup {
-    bottom: 90px;
-    right: 15px;
-  }
-}
-        
-
-    </style>
-    
-<!-- SCHEMA.ORG  -->
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Private Surf Coaching",
-  "description": "One-on-one professional surf coaching for rapid progression.",
-  "provider": { "@id": "https://sambasurfshop.com/#organization" },
-  "offers": {
-    "@type": "Offer",
-    "price": "35",
-    "priceCurrency": "EUR"
-  }
-}
-</script>
-
-    <!-- Google tag (gtag.js) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private Surf Lessons in Taghazout from €35 | Samba Surf</title>
+<meta name="description" content="Private 1:1 surf lessons in Taghazout for beginners and improving surfers. 2 hours with your own local coach, board and wetsuit included. From €35. Book on WhatsApp.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://sambasurfshop.com/courses/private-surf-coaching.html">
+<link rel="alternate" hreflang="en" href="https://sambasurfshop.com/courses/private-surf-coaching.html">
+<link rel="alternate" hreflang="fr" href="https://sambasurfshop.com/fr/cours/cours-de-surf-prive.html">
+<link rel="alternate" hreflang="x-default" href="https://sambasurfshop.com/courses/private-surf-coaching.html">
+<meta name="theme-color" content="#14110F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Samba Surf Shop &amp; School">
+<meta property="og:title" content="Private Surf Lessons in Taghazout from €35 | Samba Surf">
+<meta property="og:description" content="Private 1:1 surf lessons in Taghazout for beginners and improving surfers. 2 hours with your own local coach, board and wetsuit included. From €35. Book on WhatsApp.">
+<meta property="og:url" content="https://sambasurfshop.com/courses/private-surf-coaching.html">
+<meta property="og:image" content="https://sambasurfshop.com/images/og/images-private-surf-coaching-3.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../images/fav/samba-fav-32x32.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/fav/samba-fav-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../images/fav/samba-fav-192x192.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/samba.css?v=10">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E30N6N1DLK"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-E30N6N1DLK');
-</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E30N6N1DLK');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["LocalBusiness","SportsActivityLocation","SportingGoodsStore"],"@id":"https://sambasurfshop.com/#business","name":"Samba Surf Shop & School","alternateName":"Samba Surf Taghazout","url":"https://sambasurfshop.com/","logo":"https://sambasurfshop.com/images/samba-logo.png","image":["https://sambasurfshop.com/images/og-samba-surf-lesson.jpg","https://sambasurfshop.com/images/open-group-session/7.webp","https://sambasurfshop.com/assets/about-samba-surf.webp"],"description":"Surf school and surf shop in Taghazout, Morocco. Beginner group lessons, private surf lessons, intermediate coaching, surf guiding, board rental, sandboarding and Paradise Valley trips.","telephone":"+212689885266","email":"sambasurfshop@gmail.com","priceRange":"€€","address":{"@type":"PostalAddress","streetAddress":"N° 0 Route Taghazoute, 5 Quartier Tagh","addressLocality":"Taghazout","addressRegion":"Souss-Massa","postalCode":"80505","addressCountry":"MA"},"geo":{"@type":"GeoCoordinates","latitude":30.5441,"longitude":-9.7087},"hasMap":"https://maps.app.goo.gl/He7owQdCey4B1HmE9","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"22:00"}],"contactPoint":{"@type":"ContactPoint","telephone":"+212689885266","contactType":"customer service","availableLanguage":["en","fr","ar"]},"areaServed":[{"@type":"Place","name":"Taghazout"},{"@type":"Place","name":"Tamraght"},{"@type":"Place","name":"Aourir"},{"@type":"Place","name":"Agadir"}],"knowsLanguage":["en","fr","ar"],"sameAs":["https://www.instagram.com/sambasurfshop/","https://www.tripadvisor.com/AttractionProductReview-g1554848-d27540474-Surf_Lessons_in_Taghazout_2_Hours-Taghazout_Souss_Massa.html","https://maps.app.goo.gl/He7owQdCey4B1HmE9"],"founder":{"@type":"Person","name":"Youness Wakrim"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Surf lessons and activities in Taghazout","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Beginner Group Surf Lesson","url":"https://sambasurfshop.com/courses/open-group-session.html"},"price":"25","priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Intermediate Surf Lesson","url":"https://sambasurfshop.com/courses/intermediate-surf-lessons.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Private Surf Lesson (1:1)","url":"https://sambasurfshop.com/courses/private-surf-coaching.html"},"price":"35","priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Private Group Surf Lesson","url":"https://sambasurfshop.com/courses/private-group-surf.html"},"price":"30","priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Surf Guiding","url":"https://sambasurfshop.com/courses/surf-guiding.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Sandboarding & Sunset Dunes Tour","url":"https://sambasurfshop.com/activities/sand-dunes.html"},"price":"25","priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Paradise Valley Trip","url":"https://sambasurfshop.com/activities/paradise-valley.html"},"price":"30","priceCurrency":"EUR"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Surf Skate Lesson","url":"https://sambasurfshop.com/activities/surf-skate.html"},"price":"20","priceCurrency":"EUR"}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Private Surf Lesson (1:1) in Taghazout","serviceType":"Surf lesson","description":"One coach, one surfer. Every minute is about you, your level and what you want to work on.","provider":{"@id":"https://sambasurfshop.com/#business"},"areaServed":{"@type":"Place","name":"Taghazout, Morocco"},"url":"https://sambasurfshop.com/courses/private-surf-coaching.html","image":"https://sambasurfshop.com/images/private-surf-coaching/3.webp","offers":{"@type":"Offer","price":"35","priceCurrency":"EUR","url":"https://sambasurfshop.com/courses/private-surf-coaching.html","availability":"https://schema.org/InStock"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sambasurfshop.com/"},{"@type":"ListItem","position":2,"name":"Surf lessons","item":"https://sambasurfshop.com/surf-packages.html"},{"@type":"ListItem","position":3,"name":"Private Surf Lesson (1:1)","item":"https://sambasurfshop.com/courses/private-surf-coaching.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a private lesson good for complete beginners?","acceptedAnswer":{"@type":"Answer","text":"Yes. With a coach just for you, beginners often stand up faster and feel more confident in the water."}},{"@type":"Question","name":"Do I need to know how to swim?","acceptedAnswer":{"@type":"Answer","text":"Basic comfort in the water is enough. Beginner sessions happen in waist-deep water."}},{"@type":"Question","name":"Where do we meet?","acceptedAnswer":{"@type":"Answer","text":"At Samba Surf Shop in Taghazout, where you'll get your board and wetsuit."}},{"@type":"Question","name":"Can I book several sessions?","acceptedAnswer":{"@type":"Answer","text":"Of course — tell us how many days you're here and we'll plan your sessions on WhatsApp."}}]}</script>
 </head>
-<body class="font-sans text-gray-800 antialiased bg-gray-50 flex flex-col min-h-screen" style="background-color: rgb(240 245 214 / var(--tw-text-opacity, 1));">
-
-    <!-- 
-      ============================================================
-      NAVBAR
-      ============================================================
-    -->
-    <!--
-      ============================================================
-      HEADER - TOP (TRANSPARENT)
-      ============================================================
-      - Absolute, taller, fades out on scroll.
-    -->
-            <header id="header-top" class="absolute top-0 left-0 right-0 z-40 text-white w-full">
-                <div class="flex justify-between items-center h-24 px-6 lg:px-10 max-w-7xl mx-auto">
-
-                    <!-- ======== LEFT: LOGO & PHONE ======== -->
-                    <div class="flex items-center gap-6">
-                        <!-- Logo -->
-                        <a href="../index.html" class="flex items-center">
-                            <img src="../images/samba-logo.png" alt="SAMBA SURF SHOP LOGO" class="h-12 w-auto object-contain">
-                        </a>
-
-                        <!-- Phone Number (Highlighted) -->
-                        <div class="hidden lg:block ml-4 border-l border-white/30 pl-6">
-                            <span class="text-xs opacity-80">Call Us 24/7</span>
-                            <p class="text-l font-semibold text-[#bf5300]/80">
-                                <!-- UPDATED: Color -->
-                                +212 689 885 266
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- ======== CENTER: NAVIGATION ======== -->
-                    <nav class="hidden lg:flex items-center gap-8">
-                        <!-- UPDATED: Added .nav-link-animate -->
-                        <a href="../index.html" class="nav-link-animate text-sm font-medium hover:text-[#bf5300]">Home</a>
-                        <a href="../about.html" class="nav-link-animate text-sm font-medium hover:text-[#bf5300]">About Us</a>
-
-                        <!-- == Surf Packages Dropdown (Full Width) == -->
-                        <div class="group">
-                            <!-- UPDATED: Removed 'relative' -->
-                            <button class="flex items-center gap-1 text-sm font-medium hover:text-[#bf5300]">
-                                <!-- UPDATED: Color -->
-                                <a href="../surf-packages.html" class="nav-link-animate text-sm font-medium hover:text-[#bf5300]">Surf Packages</a>
-                                <svg class="w-4 h-4 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                </svg>
-                            </button>
-                            <!-- UPDATED: Dropdown Panel - Full-width -->
-                            <div class="dropdown-panel absolute top-full left-0 right-0 
-                                opacity-0 invisible group-hover:opacity-100 group-hover:visible
-                                transform translate-y-2 group-hover:translate-y-0
-                                ">
-                                <!-- UPDATED: Removed 'w-screen', added 'right-0' -->
-                                <div class="bg-white text-gray-800 shadow-2xl surf-shape">
-                                    <!-- UPDATED: 3-Column Layout (Centered) -->
-                                    <div class="flex p-8 max-w-7xl mx-auto">
-                                        <!-- Part 1: 33% -->
-                                        <div class="w-1/3 flex-shrink-0 pr-8">
-                                            <h3 class="text-lg font-semibold mb-2 text-[#bf5300]">Our Surf Packages</h3>
-                                            <!-- UPDATED: Color -->
-                                            <p class="text-sm text-gray-600">Catch the waves with us! From beginner lessons to private coaching and guided surf adventures, we have the perfect session for everyone.</p>
-                                        </div>
-
-                                        <!-- Part 2: 33% (The List) -->
-                                        <div class="w-1/3 px-8 border-l border-r border-gray-200 flex items-center"> 
-                                            <nav class="flex flex-col gap-2">
-                                                <a href="../courses/open-group-session.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">Open Group Session</a>
-                                                <a href="../courses/private-surf-coaching.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">Private Surf Coaching</a>
-                                                <a href="../courses/private-group-surf.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">Private Group Surf</a>
-                                            </nav>
-                                        </div>
-
-                                        <!-- Part 3: 33% -->
-                                        <div class="w-1/3 flex-shrink-0 pl-8 flex flex-col items-center justify-center">
-                                            <img src="../images/samba-logo.png" alt="SAMBA SURF SHOP LOGO" class="h-12 w-auto object-contain mb-6">
-                                            <!-- UPDATED: Color -->
-                                            <a href="../surf-packages.html" class="inline-block bg-[#bf5300] text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#a64900] transition-colors">
-                                                <!-- UPDATED: Color -->
-                                                Show All Surf Packages
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- == activities Dropdown (Full Width) == -->
-                        <div class="group">
-                            <!-- UPDATED: Removed 'relative' -->
-                            <button class="flex items-center gap-1 text-sm font-medium hover:text-[#bf5300]">
-                                <!-- UPDATED: Color -->
-                                <a href="../activities.html" class="nav-link-animate text-sm font-medium hover:text-[#bf5300]">Activities</a>
-                                <svg class="w-4 h-4 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                </svg>
-                            </button>
-                            <!-- UPDATED: Dropdown Panel - Full-width -->
-                            <div class="dropdown-panel absolute top-full left-0 right-0
-                                opacity-0 invisible group-hover:opacity-100 group-hover:visible
-                                transform translate-y-2 group-hover:translate-y-0
-                                ">
-                                <!-- UPDATED: Removed 'w-screen', added 'right-0' -->
-                                <div class="bg-white text-gray-800 shadow-2xl surf-shape">
-                                    <!-- UPDATED: 3-Column Layout (Centered) -->
-                                    <div class="flex p-8 max-w-7xl mx-auto">
-                                        <!-- Part 1: 33% -->
-                                        <div class="w-1/3 flex-shrink-0 pr-8">
-                                            <h3 class="text-lg font-semibold mb-2 text-[#bf5300]">Our Activities</h3>
-                                            <!-- UPDATED: Color -->
-                                            <p class="text-sm text-gray-600">From epic surf sessions to trips in Paradise Valley, dune adventures, and surf-skate fun — we bring unforgettable experiences to every day.</p>
-                                        </div>
-
-                                        <!-- Part 2: 33% (The List) -->
-                                        <div class="w-1/3 px-8 border-l border-r border-gray-200 flex items-center">
-                                            <nav class="flex flex-col gap-2">
-                                                <a href="../activities/paradise-valley.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">paradise valley</a>
-                                                <a href="../activities/sand-dunes.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">sand dunes</a>
-                                                <a href="../activities/surf-skate.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">surf skate</a>
-                                            </nav>
-                                        </div>
-
-                                        <!-- Part 3: 33% -->
-                                        <div class="w-1/3 flex-shrink-0 pl-8 flex flex-col items-center justify-center">
-                                            <img src="../images/samba-logo.png" alt="SAMBA SURF SHOP LOGO" class="h-12 w-auto object-contain mb-6">
-                                            <!-- UPDATED: Color -->
-                                            <a href="../activities.html" class="inline-block bg-[#bf5300] text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#a64900] transition-colors">
-                                                <!-- UPDATED: Color -->
-                                                Show All Activities
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <a href="../gallery.html" class="nav-link-animate text-sm font-medium hover:text-[#bf5300]">Gallery</a>
-                        <a href="../contact.html" class="nav-link-animate text-sm font-medium hover:text-[#bf5300]">Contact</a>
-                        <!-- UPDATED: Class & Color -->
-                    </nav>
-
-                    <!-- ======== RIGHT: CTA & MOBILE TOGGLE ======== -->
-                    <div class="flex items-center gap-4">
-                        <!-- CTA Button -->
-                        <a href="../contact.html" class="hidden md:block text-sm font-semibold rounded-full px-5 py-2.5
-                            bg-white text-[#bf5300]
-                            hover:bg-gray-200 hover:text-[#a64900] transition-colors">
-                            <!-- UPDATED: Color -->
-                            Book now
-                        </a>
-
-                        <!-- Mobile Menu Toggle -->
-                        <button class="mobile-menu-toggle lg:hidden p-2 rounded-md z-50 text-white">
-                            <svg class="menu-icon-open w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-                            </svg>
-                            <svg class="menu-icon-close w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-            </header>
-
-            <!--
-      ============================================================
-      HEADER - STICKY (GLASSY ORANGE)
-      ============================================================
-      - Fixed, shorter, slides in from top.
-      - Hidden by default with -translate-y-full.
-    -->
-            <header id="header-sticky" class="fixed top-0 left-0 right-0 z-50 text-white w-full
-                             bg-[#bf5300]/90 backdrop-blur-md shadow-lg
-                             -translate-y-full invisible">
-                <div class="flex justify-between items-center h-[4.5rem] px-6 lg:px-10 max-w-7xl mx-auto">
-
-                    <!-- ======== LEFT: LOGO & PHONE ======== -->
-                    <div class="flex items-center gap-6">
-                        <!-- Logo -->
-                        <a href="../index.html" class="text-2xl font-bold tracking-tight">
-                            <img src="../images/samba-logo-white.png" alt="SAMBA SURF SHOP LOGO" class="h-12 w-auto object-contain">
-                        </a>
-
-                        <!-- Phone Number (Highlighted) -->
-                        <div class="hidden lg:block ml-4 border-l border-white/30 pl-6">
-                            <span class="text-xs opacity-80">Call Us 24/7</span>
-                            <p class="text-l font-semibold text-white">
-                                +212 689 885 266
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- ======== CENTER: NAVIGATION ======== -->
-                    <nav class="hidden lg:flex items-center gap-8">
-                        <!-- UPDATED: Added .nav-link-animate (and adjusted color for dark bg) -->
-                        <a href="../index.html" class="nav-link-animate text-sm font-medium hover:text-gray-200">Home</a>
-                        <a href="../about.html" class="nav-link-animate text-sm font-medium hover:text-gray-200">About Us</a>
-
-                        <!-- == Surf Packages Dropdown (Full Width) == -->
-                        <div class="group">
-                            <!-- UPDATED: Removed 'relative' -->
-                            <button class="flex items-center gap-1 text-sm font-medium hover:text-gray-200">
-                                <a href="../surf-packages.html" class="nav-link-animate text-sm font-medium hover:text-gray-200">Surf Packages</a>
-                                <svg class="w-4 h-4 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                </svg>
-                            </button>
-                            <!-- UPDATED: Dropdown Panel - Full-width -->
-                            <div class="dropdown-panel absolute top-full left-0 right-0
-                                opacity-0 invisible group-hover:opacity-100 group-hover:visible
-                                transform translate-y-2 group-hover:translate-y-0
-                                ">
-                                <!-- UPDATED: Removed 'w-screen', added 'right-0' -->
-                                <div class="bg-white text-gray-800 shadow-2xl surf-shape">
-                                    <!-- UPDATED: 3-Column Layout (Centered) -->
-                                    <div class="flex p-8 max-w-7xl mx-auto">
-                                        <!-- Part 1: 33% -->
-                                        <div class="w-1/3 flex-shrink-0 pr-8">
-                                            <h3 class="text-lg font-semibold mb-2 text-[#bf5300]">Our Surf Packages</h3>
-                                            <!-- UPDATED: Color -->
-                                            <p class="text-sm text-gray-600">Catch the waves with us! From beginner lessons to private coaching and guided surf adventures, we have the perfect session for everyone.</p>
-                                        </div>
-
-                                        <!-- Part 2: 33% (The List) -->
-                                        <div class="w-1/3 px-8 border-l border-r border-gray-200 flex items-center">
-                                            <nav class="flex flex-col gap-2">
-                                                <a href="../courses/open-group-session.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">Open Group Session</a>
-                                                <a href="../courses/private-surf-coaching.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">Private Surf Coaching</a>
-                                                <a href="../courses/private-group-surf.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">Private Group Surf</a>
-                                            </nav>
-                                        </div>
-
-                                        <!-- Part 3: 33% -->
-                                        <div class="w-1/3 flex-shrink-0 pl-8 flex flex-col items-center justify-center">
-                                            <img src="images/samba-logo.png" alt="SAMBA SURF SHOP LOGO" class="h-12 w-auto object-contain mb-6">
-                                            <!-- UPDATED: Color -->
-                                            <a href="../surf-packages.html" class="inline-block bg-[#bf5300] text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#a64900] transition-colors">
-                                                <!-- UPDATED: Color -->
-                                                Show All Surf Packages
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- == activities Dropdown (Full Width) == -->
-                        <div class="group">
-                            <!-- UPDATED: Removed 'relative' -->
-                            <button class="flex items-center gap-1 text-sm font-medium hover:text-gray-200">
-                                <a href="../activities.html" class="nav-link-animate text-sm font-medium hover:text-gray-200">Activities</a>
-                                <svg class="w-4 h-4 opacity-70" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                                </svg>
-                            </button>
-                            <!-- UPDATED: Dropdown Panel - Full-width -->
-                            <div class="dropdown-panel absolute top-full left-0 right-0
-                                opacity-0 invisible group-hover:opacity-100 group-hover:visible
-                                transform translate-y-2 group-hover:translate-y-0
-                                ">
-                                <!-- UPDATED: Removed 'w-screen', added 'right-0' -->
-                                <div class="bg-white text-gray-800 shadow-2xl surf-shape">
-                                    <!-- UPDATED: 3-Column Layout (Centered) -->
-                                    <div class="flex p-8 max-w-7xl mx-auto">
-                                        <!-- Part 1: 33% -->
-                                        <div class="w-1/3 flex-shrink-0 pr-8">
-                                            <h3 class="text-lg font-semibold mb-2 text-[#bf5300]">Our Activities</h3>
-                                            <!-- UPDATED: Color -->
-                                            <p class="text-sm text-gray-600">From epic surf sessions to trips in Paradise Valley, dune adventures, and surf-skate fun — we bring unforgettable experiences to every day.</p>
-                                        </div>
-
-                                        <!-- Part 2: 33% (The List) -->
-                                        <div class="w-1/3 px-8 border-l border-r border-gray-200 flex items-center">
-                                            <nav class="flex flex-col gap-2">
-                                                <a href="../activities/paradise-valley.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">paradise valley</a>
-                                                <a href="../activities/sand-dunes.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">sand dunes</a>
-                                                <a href="../activities/surf-skate.html" class="nav-link-animate block text-sm font-medium text-gray-700 hover:text-[#bf5300]">surf skate</a>
-                                            </nav>
-                                        </div>
-
-                                        <!-- Part 3: 33% -->
-                                        <div class="w-1/3 flex-shrink-0 pl-8 flex flex-col items-center justify-center">
-                                            <img src="../images/samba-logo.png" alt="SAMBA SURF SHOP LOGO" class="h-12 w-auto object-contain mb-6">
-                                            <!-- UPDATED: Color -->
-                                            <a href="../activities.html" class="inline-block bg-[#bf5300] text-white px-5 py-2.5 rounded-full text-sm font-semibold hover:bg-[#a64900] transition-colors">
-                                                <!-- UPDATED: Color -->
-                                                Show All Activities
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <a href="../gallery.html" class="nav-link-animate text-sm font-medium hover:text-gray-200">Gallery</a>
-                        <a href="../contact.html" class="nav-link-animate text-sm font-medium hover:text-gray-200">Contact</a>
-                        <!-- UPDATED: Class -->
-                    </nav>
-
-                    <!-- ======== RIGHT: CTA & MOBILE TOGGLE ======== -->
-                    <div class="flex items-center gap-4">
-                        <!-- CTA Button -->
-                        <a href="../contact.html" class="hidden md:block text-sm font-semibold rounded-full px-5 py-2.5
-                            bg-white text-[#bf5300]
-                            hover:bg-gray-200 transition-colors">
-                    Book now
-                </a>
-
-                        <!-- Mobile Menu Toggle -->
-                        <button class="mobile-menu-toggle lg:hidden p-2 rounded-md z-50 text-white">
-                            <svg class="menu-icon-open w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-                            </svg>
-                            <svg class="menu-icon-close w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-            </header>
-
-            <!-- MOBILE MENU (FULL SCREEN) -->
-
-            <div id="mobile-menu" class="fixed top-0 left-0 w-full h-screen bg-gray-900/95 backdrop-blur-lg
-                flex flex-col items-center justify-start gap-8 pt-24 px-6
-                opacity-0 invisible transition-all duration-300 lg:hidden z-[60]">
-
-                <!-- Mobile Menu Close Button (Top Right) -->
-                <button class="mobile-menu-toggle absolute top-6 right-6 p-2 rounded-md z-50 text-white">
-                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-                    </svg>
-                </button>
-
-                <!-- Logo at top-center -->
-                <a href="../index.html" class="mobile-menu-link text-2xl font-bold text-white mb-12">
-                    <img src="../images/samba-logo-white.png" alt="SAMBA SURF SHOP LOGO" class="h-12 w-auto object-contain">
-                </a>
-
-                <a href="../index.html" class="mobile-menu-link text-white text-2xl font-semibold">Home</a>
-                <a href="../about.html" class="mobile-menu-link text-white text-2xl font-semibold">About Us</a>
-
-                <!-- Mobile Surf Packages Dropdown -->
-                <div class="text-center">
-                    <button class="mobile-dropdown-toggle text-white text-2xl font-semibold flex items-center gap-2">
-                        <a href="../surf-packages.html" class="mobile-menu-link text-white text-2xl font-semibold">Surf Packages</a>
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                        </svg>
-                    </button>
-                    <div class="mobile-dropdown-content hidden mt-4 space-y-3">
-                        <a href="../courses/open-group-session.html" class="mobile-menu-link block text-gray-400 text-lg">Open Group Session</a>
-                        <a href="../courses/private-surf-coaching.html" class="mobile-menu-link block text-gray-400 text-lg">Private Surf Coaching</a>
-                        <a href="../courses/private-group-surf.html" class="mobile-menu-link block text-gray-400 text-lg">Private Group Surf</a>
-                    </div>
-                </div>
-
-                <!-- Mobile activities Dropdown -->
-                <div class="text-center">
-                    <button class="mobile-dropdown-toggle text-white text-2xl font-semibold flex items-center gap-2">
-                        <a href="../activities.html" class="mobile-menu-link text-white text-2xl font-semibold">Activities</a>
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                        </svg>
-                    </button>
-                    <div class="mobile-dropdown-content hidden mt-4 space-y-3">
-                        <a href="../activities/paradise-valley.html" class="mobile-menu-link block text-gray-400 text-lg">paradise valley</a>
-                        <a href="../activities/sand-dunes.html" class="mobile-menu-link block text-gray-400 text-lg">sand dunes</a>
-                        <a href="../activities/surf-skate.html" class="mobile-menu-link block text-gray-400 text-lg">surf skate</a>
-                    </div>
-                </div>
-                <a href="../gallery.html" class="mobile-menu-link text-white text-2xl font-semibold">Gallery</a>
-                <a href="../contact.html" class="mobile-menu-link text-white text-2xl font-semibold">Contact</a>
-
-                <a href="../contact.html" class="mobile-menu-link mt-8 text-lg font-semibold rounded-full px-6 py-3 bg-[#bf5300] text-white hover:bg-[#a64900]">
-                    <!-- UPDATED: Color -->
-                    Book now
-                </a>
-            </div>
-
-            <!--
-      ============================================================
-      END HEADER MENU
-      ============================================================
-    -->
-
-    <!-- 
-      ============================================================
-      HERO SECTION
-      ============================================================
-    -->
-    <section id="home" class="relative flex items-center justify-center overflow-hidden min-h-screen">
-                    <div class="absolute inset-0 z-0" style="background-image: url(../images/open-group-session/22.webp); background-size: cover; background-position: center center; background-attachment: fixed;">
-                        <div class="absolute inset-0 bg-gradient-to-b from-foreground/60 via-foreground/40 to-background/80"></div>
-                    </div>
-                    <div class="relative z-10 container mx-auto px-4 text-center text-white">
-                        <div class="animate-fadeInUp">
-                            <div class="inline-flex items-center gap-2 bg-primary/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-waves w-5 h-5">
-                                    <path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path>
-                                    <path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path>
-                                    <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path>
-                                </svg><span class="text-sm font-medium">Where Art Meets the Ocean</span></div>
-                            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">private surf<span class="text-primary"> Lessons</span></h1>
-                            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto text-gray-100"Enjoy personalized surf lessons with a dedicated local instructor. Learn faster, build confidence, and catch more waves!.</p>
-                        </div>
-                    </div>
-                    <div class="absolute bottom-0 left-0 w-full h-24 md:h-32 shape-hero z-10">
-                        <svg class="w-full h-full" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="currentColor">
-                            <path d="M0,80 C360,130 720,30 1080,80 C1260,105 1350,80 1440,70 L1440,120 L0,120 Z"></path>
-                        </svg>
-                    </div>
-                </section>
-
-    <!-- 
-      ============================================================
-      MAIN CONTENT
-      ============================================================
-    -->
-    <main id="details" class="relative z-20 pb-24 lg:pt-24">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col lg:flex-row gap-8 xl:gap-16">
-                
-                <!-- LEFT COLUMN: Content -->
-                <div class="lg:w-2/3 lg:-mt-20 relative z-30">
-
-                    <div class="lg:hidden mb-8 relative group">
-                         <!-- Subtle rotation background -->
-                        <div class="absolute inset-0 bg-primary/10 rounded-3xl transform rotate-1"></div>
-                        
-                        <!-- Card Content -->
-                        <div class="bg-white rounded-3xl p-6 shadow-xl border border-gray-100 relative z-10">
-                            <div class="flex justify-between items-start mb-5">
-                                <div>
-                                     <span class="bg-[#bf5300] text-white text-[10px] font-bold px-2 py-1 rounded-md uppercase tracking-wider shadow-sm mb-2 inline-block">Most Popular</span>
-                                     <h3 class="font-black text-xl text-gray-900">private surf coaching</h3>
-                                </div>
-                                 <div class="text-right">
-                                    <div class="flex items-center justify-end gap-2">
-                                        <span class="text-sm text-gray-400 line-through font-medium">50€</span>
-                                        <p class="text-3xl font-black text-primary">35€</p>
-                                    </div>
-                                    <p class="text-[10px] text-gray-400 font-medium">per person</p>
-                                </div>
-                            </div>
-                            
-                            <!-- Quick Specs Bar -->
-                            <div class="flex justify-between gap-2 text-xs text-gray-600 mb-6 bg-gray-50 p-3 rounded-xl border border-gray-100">
-                                 <div class="flex flex-col items-center gap-1">
-                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock" class="lucide lucide-clock w-4 h-4 text-primary"><path d="M12 6v6l4 2"></path><circle cx="12" cy="12" r="10"></circle></svg> 
-                                     <span class="font-bold">2 Hours</span>
-                                 </div>
-                                 <div class="flex h-8 w-px bg-gray-200"></div>
-                                 <div class="flex flex-col items-center gap-1">
-                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="users" class="lucide lucide-users w-4 h-4 text-primary"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg> 
-                                     <span class="font-bold">Max 1</span>
-                                 </div>
-                                 <div class="flex h-8 w-px bg-gray-200"></div>
-                                 <div class="flex flex-col items-center gap-1">
-                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="waves" class="lucide lucide-waves w-4 h-4 text-primary"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"></path></svg> 
-                                     <span class="font-bold">All Gear</span>
-                                 </div>
-                            </div>
-
-                            <!-- Includes List (Short) -->
-                            <ul class="space-y-3 mb-6">
-                                <li class="flex items-start gap-3 text-sm text-gray-700">
-                                    <div class="bg-green-100 p-1 rounded-full text-green-600 shrink-0 mt-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-3 h-3"><path d="M20 6 9 17l-5-5"></path></svg></div>
-                                    <span class="font-medium">Full Equipment (Wetsuit + Board)</span>
-                                </li>
-                                 <li class="flex items-start gap-3 text-sm text-gray-700">
-                                    <div class="bg-green-100 p-1 rounded-full text-green-600 shrink-0 mt-0.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-3 h-3"><path d="M20 6 9 17l-5-5"></path></svg></div>
-                                    <span class="font-medium">Surfboard & wetsuit provided</span>
-                                </li>
-                            </ul>
-
-                            <button class="w-full bg-[#bf5300] text-white text-center font-bold py-3.5 rounded-xl shadow-lg shadow-orange-200 hover:bg-[#a64900] hover:shadow-xl transition-all active:scale-95 flex items-center justify-center gap-2">
-                                Book Now <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right w-4 h-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-                            </button>
-                        </div>
-                    </div>
-                    
-                    <!-- Intro Card -->
-                    <div class="bg-white rounded-3xl p-6 md:p-10 shadow-soft border border-gray-100 mb-8">
-                        <div class="flex flex-col md:flex-row gap-8 items-start">
-                            <div class="flex-1">
-                                <h2 class="text-3xl font-bold mb-4 text-gray-900">Why choose this lesson?</h2>
-                                <p class="text-gray-600 leading-relaxed mb-6">
-                                    <strong>Personalized, focused, fast progress.</strong> <br> Our <strong>private surf coaching</strong> is designed for anyone who wants full attention from an experienced instructor. Whether you’re a complete beginner or looking to improve your technique, you’ll learn at your own pace and achieve results faster.
-                                </p>
-                                <div class="flex flex-wrap gap-3">
-    <span class="bg-white border border-red-400 text-red-600 px-3 py-1.5 rounded-lg text-sm font-medium flex items-center gap-2">
-        <i data-lucide="user" class="w-4 h-4"></i>
-        <span>Individual Attention — Instructor focused solely on you</span>
-    </span>
-
-    <span class="bg-white border border-purple-400 text-purple-600 px-3 py-1.5 rounded-lg text-sm font-medium flex items-center gap-2">
-        <i data-lucide="zap" class="w-4 h-4"></i>
-        <span>Fast Learning — Maximize progress in a short session</span>
-    </span>
-
-    <span class="bg-white border border-emerald-400 text-emerald-600 px-3 py-1.5 rounded-lg text-sm font-medium flex items-center gap-2">
-        <i data-lucide="gauge" class="w-4 h-4"></i>
-        <span>Flexible Pace — Tailored to your goals and comfort</span>
-    </span>
-
-    <span class="bg-white border border-blue-400 text-blue-600 px-3 py-1.5 rounded-lg text-sm font-medium flex items-center gap-2">
-        <i data-lucide="package" class="w-4 h-4"></i>
-        <span>All Equipment Provided — Board, wetsuit, leash, wax</span>
-    </span>
-
-    <span class="bg-white border border-amber-400 text-amber-600 px-3 py-1.5 rounded-lg text-sm font-medium flex items-center gap-2">
-        <i data-lucide="camera" class="w-4 h-4"></i>
-        <span>Photos on Request — Capture your personal surf experience</span>
-    </span>
-</div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Itinerary -->
-                    <div class="bg-white rounded-3xl p-6 md:p-10 shadow-card border border-gray-100 mb-8">
-                        <h3 class="text-2xl font-bold mb-8 flex items-center gap-3">
-                            <span class="bg-primary/10 text-primary p-2 rounded-lg"><i data-lucide="map" class="w-6 h-6"></i></span>
-                            LESSON ROADMAP
-                        </h3>
-                        
-                        <div class="relative border-l-2 border-dashed border-gray-200 ml-4 space-y-12">
-                            <!-- Step 1 -->
-                            <div class="relative pl-10">
-                                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-[#bf5300] ring-4 ring-white"></div>
-                                <div>
-                                    <h4 class="font-bold text-lg text-gray-900">Meet & Gear Up at Samba Surf Shop (10–15 min)</h4>
-                                    <p class="text-gray-500 text-sm mt-1">Meet your instructor directly at Samba Surf Shop, get your wetsuit, and choose the board that fits your level. Once everyone is ready, you’ll head together to the beach.</p>
-                                </div>
-                            </div>
-                            <!-- Step 2 -->
-                            <div class="relative pl-10">
-                                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-[#bf5300] ring-4 ring-white"></div>
-                                <div>
-                                    <h4 class="font-bold text-lg text-gray-900">Beach Theory (10–15 min)</h4>
-                                    <p class="text-gray-500 text-sm mt-1">Learn the basics on the sand:</p>
-                                    <ul class="list-disc list-inside text-sm text-gray-600 font-medium mt-2 space-y-1">
-                                        <li>The “pop-up” technique</li>
-                                        <li>Paddling & balance</li>
-                                        <li>Ocean safety and wave basics</li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <!-- Step 3 -->
-                            <div class="relative pl-10">
-                                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-[#bf5300] ring-4 ring-white"></div>
-                                <div>
-                                    <h4 class="font-bold text-lg text-gray-900">Hit the Water (1.5 Hours)</h4>
-                                    <p class="text-gray-500 text-sm mt-1">Head into waist-deep water with your instructor. <br> You’ll practice paddling, standing up, and catching your first waves — with help every step of the way.</p>
-                                </div>
-                            </div>
-                            <!-- Step 4 -->
-                            <div class="relative pl-10">
-                                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-[#bf5300] ring-4 ring-white"></div>
-                                <div>
-                                    <h4 class="font-bold text-lg text-gray-900">Break & Feedback</h4>
-                                    <p class="text-gray-500 text-sm mt-1">Relax, drink water, and get personalized tips to improve your next session.</p>
-                                </div>
-                            </div>
-                            <!-- Step 5 -->
-                            <div class="relative pl-10">
-                                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-[#bf5300] ring-4 ring-white"></div>
-                                <div>
-                                    <h4 class="font-bold text-lg text-gray-900">Free Surf Time (Optional – Until End of Day)</h4>
-                                    <p class="text-gray-500 text-sm mt-1">After the guided session, students who want to keep practicing can continue surfing independently, using the board for as long as they need until the end of the day.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Gallery Grid -->
-                    <div class="mb-12">
-                        <h3 class="text-2xl font-bold mb-6 px-2">Captured Moments</h3>
-                        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 h-[16rem] md:h-[20rem]">
-                            <div class="md:col-span-2 relative group overflow-hidden rounded-2xl">
-                                <img src="../images/private-surf-coaching/1.webp" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Surfing">
-                            </div>
-                            <div class="relative group overflow-hidden rounded-2xl">
-                                <img src="../images/private-surf-coaching/2.webp" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Group">
-                            </div>
-                            <div class="relative group overflow-hidden rounded-2xl">
-                                <img src="../images/private-surf-coaching/3.webp" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Smiles">
-                                <div class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                                    <i data-lucide="instagram" class="text-white w-8 h-8"></i>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- FAQ -->
-                    <div id="faq" class="space-y-4">
-                        <h3 class="text-2xl font-bold mb-4 px-2">COMMON QUESTIONS</h3>
-                        <details class="group bg-white p-5 rounded-2xl border border-gray-100 open:shadow-md transition-all">
-                            <summary class="flex justify-between items-center font-bold text-gray-800 cursor-pointer list-none select-none">
-                                <span>Do I need to know how to swim?</span>
-                                <span class="bg-gray-100 p-1 rounded-full group-open:rotate-180 transition-transform"><i data-lucide="chevron-down" class="w-4 h-4"></i></span>
-                            </summary>
-                            <p class="text-gray-600 mt-4 leading-relaxed">Basic comfort in the water is enough. Lessons are held in waist-deep water, so you can always stand.</p>
-                        </details>
-                        <details class="group bg-white p-5 rounded-2xl border border-gray-100 open:shadow-md transition-all">
-                            <summary class="flex justify-between items-center font-bold text-gray-800 cursor-pointer list-none select-none">
-                                <span>What should I bring?</span>
-                                <span class="bg-gray-100 p-1 rounded-full group-open:rotate-180 transition-transform"><i data-lucide="chevron-down" class="w-4 h-4"></i></span>
-                            </summary>
-                            <p class="text-gray-600 mt-4 leading-relaxed">Just:</p>
-                            <ul class="list-disc list-inside text-sm text-gray-600 font-medium mt-2 space-y-1">
-                                <li>Swimwear (under the wetsuit)</li>
-                                <li>Towel</li>
-                                <li>Sunscreen</li>
-                                <li>Bottle of water</li>
-                            </ul>
-                            <p class="text-gray-600 mt-4 leading-relaxed">We provide board + wetsuit + leash + wax.</p>
-                    
-                        </details>
-                        <details class="group bg-white p-5 rounded-2xl border border-gray-100 open:shadow-md transition-all">
-                            <summary class="flex justify-between items-center font-bold text-gray-800 cursor-pointer list-none select-none">
-                                <span>Is transport included?</span>
-                                <span class="bg-gray-100 p-1 rounded-full group-open:rotate-180 transition-transform"><i data-lucide="chevron-down" class="w-4 h-4"></i></span>
-                            </summary>
-                            <p class="text-gray-600 mt-4 leading-relaxed">Because it’s a group lesson, meeting point is usually the beach.</p>
-                        </details>
-                    </div>
-
-                </div>
-
-                <!-- RIGHT COLUMN: Sticky Booking Card (Desktop) -->
-                <div class="hidden lg:block lg:w-1/3 relative">
-                    <div id="book-area" class="sticky top-20">
-                        <div class="bg-white p-8 rounded-3xl shadow-soft border border-gray-100 overflow-hidden relative">
-                            <!-- Discount Badge -->
-                            <div class="absolute top-0 right-0 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-bl-xl">
-                                DISCOUNT : 30% OFF
-                            </div>
-
-                            <!-- Header -->
-                            <div class="mb-6">
-                                <h3 class="font-black text-2xl text-gray-900">private surf coaching</h3>
-                                <div class="flex items-end gap-2 mt-2">
-                                    <span class="text-4xl font-black text-primary">35€</span>
-                                    <span class="text-gray-400 font-medium mb-1 line-through text-sm">50€</span>
-                                    <span class="text-xs text-gray-400 mb-2">/ person</span>
-                                </div>
-                            </div>
-
-                            <!-- Highlights -->
-                            <div class="grid grid-cols-2 gap-3 mb-6">
-                                <div class="bg-gray-50 p-3 rounded-xl border border-gray-100 text-center">
-                                    <i data-lucide="clock" class="w-5 h-5 mx-auto mb-1 text-primary"></i>
-                                    <span class="block font-bold text-gray-800 text-sm">2 Hours</span>
-                                </div>
-                                <div class="bg-gray-50 p-3 rounded-xl border border-gray-100 text-center">
-                                    <i data-lucide="users" class="w-5 h-5 mx-auto mb-1 text-primary"></i>
-                                    <span class="block font-bold text-gray-800 text-sm">Max 1</span>
-                                </div>
-                            </div>
-
-                            <!-- Includes -->
-                            <div class="space-y-6 mb-8">
-                                <div>
-                                    <h5 class="font-bold text-sm mb-3 text-gray-900 uppercase tracking-wide">Included</h5>
-                                    <ul class="check-list text-sm text-gray-600 font-medium">
-                                        <li>Certified Surf Instructor</li>
-                                        <li>Surfboard & Wetsuit</li>
-                                        <li>Ocean safety introduction</li>
-                                    </ul>
-                                </div>
-                                <div>
-                                    <h5 class="font-bold text-sm mb-3 text-gray-900 uppercase tracking-wide">Not Included</h5>
-                                    <ul class="cross-list text-sm text-gray-600 font-medium">
-                                        <li>Lunch</li>
-                                        <li>Beach Towel</li>
-                                        <li>Hotel Pickup & Drop-off</li>
-                                        <li>Photos (available on request)</li>
-                                    </ul>
-                                </div>
-                            </div>
-
-                            <!-- CTA Button -->
-                            <button class="w-full bg-primary hover:bg-primary-dark text-white font-bold py-4 rounded-xl shadow-lg hover:shadow-xl transform active:scale-95 transition-all flex items-center justify-center gap-2 group">
-                                <span>Book Now</span>
-                                <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
-                            </button>
-                            
-                        </div>
-                        
-                        <!-- Mini Review -->
-                        <div class="mt-6 bg-white/50 backdrop-blur p-4 rounded-2xl flex items-center gap-4 border border-gray-200/50">
-                            <img src="../images/open-group-session/20.webp" class="w-12 h-12 rounded-full object-cover ring-2 ring-primary" alt="Head Coach">
-                            <div>
-                                <p>Head Coach</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </main>
-
-    <!-- ============================================
-         REVIEWS SECTION (REDESIGNED)
-         ============================================ -->
-<section id="reviews" class="relative bg-white pt-24 pb-32 overflow-hidden">
-    <div class="container mx-auto px-4 relative z-10">
-        <!-- Header -->
-        <div class="text-center mb-16">
-            <span class="text-[#bf5300] font-bold tracking-wider uppercase text-sm mb-2 block">Testimonials</span>
-            <h2 class="text-4xl md:text-5xl font-bold mb-4 text-gray-900">Samba Vibes from Our Surfers</h2>
-            <div class="w-20 h-1.5 bg-[#bf5300] mx-auto rounded-full mt-4"></div>
-            <p class="text-gray-500 mt-4 text-lg">Over 100 5-star experiences and counting!</p>
-        </div>
-        
-        <div class="grid md:grid-cols-3 gap-8">
-            <!-- Review Card 1 -->
-            <div class="bg-gray-50 p-8 rounded-tr-3xl rounded-bl-3xl border border-gray-100 shadow-xl hover:shadow-2xl transition-all duration-300 group hover:-translate-y-2 relative">
-                <!-- Quote Icon -->
-                <div class="absolute -top-4 -right-4 bg-[#bf5300] text-white w-10 h-10 flex items-center justify-center rounded-full shadow-lg group-hover:scale-110 transition-transform">
-                    <i class="fa-solid fa-quote-right"></i>
-                </div>
-                
-                <div class="flex text-[#bf5300] mb-4 text-sm">
-                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                </div>
-                
-                <p class="text-gray-600 italic mb-8 leading-relaxed">"Really good experience! We were very beginner and our instructor was very patient and helpful with very clear instruction and super attentive!! Would highly recommend anyone learning to surf in his little nervous about it!!"</p>
-                
-                <div class="flex items-center gap-4 mt-auto border-t border-gray-200 pt-6">
-                    <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-[#bf5300] text-lg border-2 border-white shadow-sm">KM</div>
-                    <div>
-                        <p class="font-bold text-gray-900">Kaitlin Mason</p>
-                        <p class="text-xs text-gray-400 uppercase tracking-wide">Surfer</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Review Card 2 (Featured) -->
-            <div class="bg-white p-8 rounded-tl-3xl rounded-br-3xl border-2 border-[#bf5300]/10 shadow-xl hover:shadow-2xl transition-all duration-300 group hover:-translate-y-2 relative md:-mt-4">
-                 <!-- Quote Icon -->
-                 <div class="absolute -top-4 -right-4 bg-[#bf5300] text-white w-10 h-10 flex items-center justify-center rounded-full shadow-lg group-hover:scale-110 transition-transform">
-                    <i class="fa-solid fa-quote-right"></i>
-                </div>
-
-                <div class="flex text-[#bf5300] mb-4 text-sm">
-                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                </div>
-
-                <p class="text-gray-600 italic mb-8 leading-relaxed">"Amazing surf lesson! It’s my first time in Taghazout, and Younes did an incredible job. A huge thank you — you guys are simply the best!"</p>
-                
-                <div class="flex items-center gap-4 mt-auto border-t border-gray-100 pt-6">
-                    <div class="w-12 h-12 bg-[#eff4d7] rounded-full flex items-center justify-center font-bold text-[#bf5300] text-lg border-2 border-white shadow-sm">T</div>
-                    <div>
-                        <p class="font-bold text-gray-900">TimCor</p>
-                        <p class="text-xs text-gray-400 uppercase tracking-wide">Surfer</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Review Card 3 -->
-            <div class="bg-gray-50 p-8 rounded-tr-3xl rounded-bl-3xl border border-gray-100 shadow-xl hover:shadow-2xl transition-all duration-300 group hover:-translate-y-2 relative">
-                 <!-- Quote Icon -->
-                 <div class="absolute -top-4 -right-4 bg-[#bf5300] text-white w-10 h-10 flex items-center justify-center rounded-full shadow-lg group-hover:scale-110 transition-transform">
-                    <i class="fa-solid fa-quote-right"></i>
-                </div>
-
-                <div class="flex text-[#bf5300] mb-4 text-sm">
-                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                </div>
-
-                <p class="text-gray-600 italic mb-8 leading-relaxed">"This is one of the best shops in Taghazout! If you want to surf it’s one of the best places ever with the most patient instructors! Would recommend 10/10"</p>
-                
-                <div class="flex items-center gap-4 mt-auto border-t border-gray-200 pt-6">
-                    <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-[#bf5300] text-lg border-2 border-white shadow-sm">NM</div>
-                    <div>
-                        <p class="font-bold text-gray-900">Natasa Milanovic</p>
-                        <p class="text-xs text-gray-400 uppercase tracking-wide">Surfer</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+ <div class="wrap hdr__in">
+  <a class="logo" href="../index.html" aria-label="Samba Surf Shop &amp; School — home"><img src="../images/samba-logo-sm.webp" alt="Samba Surf Shop Taghazout" width="440" height="185"></a>
+  <nav class="nav" aria-label="Main">
+   <div class="dd"><button type="button" aria-haspopup="true">Surf lessons <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="dd__panel"><a href="../courses/open-group-session.html"><strong>Beginner group lessons</strong><small>Small groups, all gear included</small></a><a href="../courses/intermediate-surf-lessons.html"><strong>Intermediate lessons</strong><small>From whitewater to green waves</small></a><a href="../courses/private-surf-coaching.html"><strong>Private lessons (1:1)</strong><small>One coach, all eyes on you</small></a><a href="../courses/private-group-surf.html"><strong>Private group lessons</strong><small>Couples, families & friends</small></a><a href="../courses/surf-guiding.html"><strong>Surf guiding</strong><small>Local knowledge, best spot of the day</small></a><a class="dd__all" href="../surf-packages.html">Compare all surf lessons →</a></div></div>
+   <div class="dd"><button type="button" aria-haspopup="true">Activities <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="dd__panel"><a href="../activities/sand-dunes.html"><strong>Sandboarding</strong><small>Dunes, tea & sunset</small></a><a href="../activities/paradise-valley.html"><strong>Paradise Valley</strong><small>Pools, palms & cliff jumps</small></a><a href="../activities/surf-skate.html"><strong>Surf skate</strong><small>Train surf moves on land</small></a><a class="dd__all" href="../activities.html">All activities →</a></div></div>
+   <a href="../about.html">About</a>
+   <a href="../index.html#reviews">Reviews</a>
+   <a href="../gallery.html">Gallery</a>
+   <a href="../faq.html">FAQ</a>
+   <a href="../contact.html">Contact</a>
+  </nav>
+  <div class="hdr__cta">
+   <nav class="lang" aria-label="Language / Langue"><a href="../courses/private-surf-coaching.html" hreflang="en" lang="en" data-lang="en" aria-current="true" title="English">EN</a><a href="../fr/cours/cours-de-surf-prive.html" hreflang="fr" lang="fr" data-lang="fr" title="Version française">FR</a></nav>
+   <a class="btn btn--primary btn--sm" href="../contact.html#book">Book now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
+  </div>
+ </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="Mobile">
+ <div class="mnav__group mnav__lang"><nav class="lang lang--menu" aria-label="Language / Langue"><a href="../courses/private-surf-coaching.html" hreflang="en" lang="en" data-lang="en" aria-current="true" title="English">EN</a><a href="../fr/cours/cours-de-surf-prive.html" hreflang="fr" lang="fr" data-lang="fr" title="Version française">FR</a></nav></div>
+ <div class="mnav__group"><a href="../index.html">Home</a></div>
+ <div class="mnav__group"><div class="mnav__label">Surf lessons</div><div class="mnav__sub"><a href="../courses/open-group-session.html">Beginner group lessons</a><a href="../courses/intermediate-surf-lessons.html">Intermediate lessons</a><a href="../courses/private-surf-coaching.html">Private lessons (1:1)</a><a href="../courses/private-group-surf.html">Private group lessons</a><a href="../courses/surf-guiding.html">Surf guiding</a><a href="../surf-packages.html">Compare all lessons →</a></div></div>
+ <div class="mnav__group"><div class="mnav__label">Activities</div><div class="mnav__sub"><a href="../activities/sand-dunes.html">Sandboarding</a><a href="../activities/paradise-valley.html">Paradise Valley</a><a href="../activities/surf-skate.html">Surf skate</a></div></div>
+ <div class="mnav__group"><a href="../about.html">About us</a><a href="../index.html#reviews">Reviews</a><a href="../gallery.html">Gallery</a><a href="../faq.html">FAQ</a><a href="../contact.html">Contact</a></div>
+ <div class="mnav__foot">
+  <a class="btn btn--wa btn--block" href="https://wa.me/212689885266?text=Hi%20Samba%21%20I%27d%20like%20to%20book%20a%20surf%20lesson." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.4z"/></svg> Book on WhatsApp</a>
+  <a class="btn btn--ghost btn--block" href="tel:+212689885266"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg> Call +212 689 885 266</a>
+  <p>Samba Surf Shop &amp; School · Taghazout, Morocco</p>
+ </div>
+</nav>
+<main id="main">
+<section class="phero">
+ <div class="phero__media"><img src="../images/private-surf-coaching/3.webp" alt="Private surf lesson in Taghazout with a Samba coach" width="1271" height="1592" fetchpriority="high"></div>
+ <div class="wrap phero__in"><nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../surf-packages.html">Surf lessons</a><span aria-hidden="true">/</span><span aria-current="page">Private lessons (1:1)</span></nav><p class="eyebrow">Fastest progress</p><h1>Private surf lessons in <span class='hl'>Taghazout</span></h1><p>One coach. One surfer. Maximum progress in minimum time — whether it's your first day or you want to sharpen your technique.</p><div class="actions" style="margin-top:24px"><a class="btn btn--primary" href="https://wa.me/212689885266?text=Hi%20Samba%21%20I%27d%20like%20to%20book%20the%20Private%20Surf%20Lesson%20%281%3A1%29." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.4z"/></svg> Book on WhatsApp</a><a class="btn btn--ghost" href="#details">What's included</a></div></div>
 </section>
-
-
-    <!-- 
-      ============================================================
-      FOOTER 
-      ============================================================
-    -->
-
-
-            <footer id="contact" class="bg-foreground text-background py-16">
-                <div class="container mx-auto px-4">
-                    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
-                        <div>
-                            <img src="../images/samba-logo.png" alt="SAMBA SURF SHOP LOGO" class="h-12 mb-6 w-auto object-contain">
-                            <p class="text-gray-300 mb-6">Where the ocean meets creativity. Join us for an unforgettable surf experience.</p>
-                            <div class="flex gap-4">
-                                <a href="https://www.instagram.com/sambasurfshop" class="hover:text-primary transition-colors">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram w-6 h-6">
-                                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-                                    </svg>
-                                </a>
-                                <a href="https://www.tripadvisor.com/AttractionProductReview-g1554848-d27540474-Surf_Lessons_in_Taghazout_2_Hours-Taghazout_Souss_Massa.html" class="hover:text-primary transition-colors">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 86" fill="currentColor" class="tripadvisor-logo w-6 h-6">
-                                        <path d="M44.508 49.657c0 6.436-5.218 11.654-11.653 11.654s-11.653-5.218-11.653-11.654c0-6.435 5.218-11.654 11.653-11.654s11.653 5.218 11.653 11.654m54.028-11.654c-6.435 0-11.653 5.218-11.653 11.654S92.1 61.311 98.536 61.311s11.653-5.218 11.653-11.654c-.002-6.432-5.215-11.647-11.647-11.65zm32.855 11.654c0 18.136-14.715 32.84-32.855 32.84a32.7 32.7 0 0 1-22.31-8.74L65.71 85.196 55.19 73.744a32.7 32.7 0 0 1-22.317 8.754C14.746 82.497.036 67.792.036 49.656a32.75 32.75 0 0 1 10.71-24.27L0 13.693h23.876c25.263-17.195 58.467-17.195 83.73 0h23.814l-10.745 11.692a32.75 32.75 0 0 1 10.716 24.271m-76.305 0c0-12.274-9.95-22.225-22.223-22.225S10.64 37.383 10.64 49.657s9.95 22.225 22.223 22.225 22.222-9.948 22.223-22.222zm35.284-33.18a64.13 64.13 0 0 0-49.326 0c14.03 5.37 24.667 17.915 24.667 32.54 0-14.624 10.635-27.17 24.66-32.538zm30.395 33.18c0-12.274-9.95-22.225-22.223-22.225s-22.223 9.95-22.223 22.224S86.268 71.88 98.54 71.88s22.223-9.95 22.223-22.225"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div>
-                            <h4 class="text-lg font-bold mb-4">Quick Links</h4>
-                            <ul class="space-y-2">
-                                <li><a href="../about.html" class="text-gray-300 hover:text-primary transition-colors">About Us</a></li>
-                                <li><a href="../surf-packages.html" class="text-gray-300 hover:text-primary transition-colors">Our Surf Packages</a></li>
-                                <li><a href="../activities.html" class="text-gray-300 hover:text-primary transition-colors">Activities</a></li>
-                                <li><a href="../gallery.html" class="text-gray-300 hover:text-primary transition-colors">Gallery</a></li>
-                                <li><a href="../contact.html" class="text-gray-300 hover:text-primary transition-colors">Contact</a></li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h4 class="text-lg font-bold mb-4">lessons/Activities</h4>
-                            <ul class="space-y-2 text-gray-300">
-                                <li><a href="../courses/open-group-session.html" class="text-gray-300 hover:text-primary transition-colors">open group session</a></li>
-                                <li><a href="../courses/private-group-surf.html" class="text-gray-300 hover:text-primary transition-colors">private group surf</a></li>
-                                <li><a href="../courses/private-surf-coaching.html" class="text-gray-300 hover:text-primary transition-colors">private surf coaching</a></li>
-                                <li><a href="../activities/paradise-valley.html" class="text-gray-300 hover:text-primary transition-colors">paradise valley</a></li>
-                                <li><a href="../activities/sand-dunes.html" class="text-gray-300 hover:text-primary transition-colors">sand dunes</a></li>
-                                <li><a href="../activities/surf-skate.html" class="text-gray-300 hover:text-primary transition-colors">surf skate</a></li>
-                        </div>
-                        <div>
-                            <h4 class="text-lg font-bold mb-4">Contact</h4>
-                            <ul class="space-y-3">
-                                <li class="flex items-center gap-2 text-gray-300">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone w-5 h-5 text-primary">
-                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                                    </svg><span>+212 689 885 266</span></li>
-                                <li class="flex items-center gap-2 text-gray-300">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail w-5 h-5 text-primary">
-                                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                                    </svg><span>sambasurfshop@gmail.com</span></li>
-                                <li class="flex items-center gap-2 text-gray-300">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin w-5 h-5 text-primary">
-                                        <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
-                                        <circle cx="12" cy="10" r="3"></circle>
-                                    </svg><span>Taghazout Beach, AGADIR - MOROCCO</span></li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
-                        <p>© 2025 SAMBA surf shop. All rights reserved.</p>
-                    </div>
-                </div>
-            </footer>
-
-            <!-- 
-      WHATSSAP BUTTON
-    -->
-    <div id="wa" class="wa__widget_container">
-        <!-- Floating Button -->
-        <div class="wa__btn_popup">
-            <div class="wa__btn_popup_txt">Need Help? <strong>Chat with us</strong></div>
-            <div class="wa__btn_popup_icon"></div>
-        </div>
-
-        <!-- Chat Box -->
-        <div class="wa__popup_chat_box transform -translate-y-[60px] translate-x-[10px] md:translate-y-0 md:translate-x-0">
-            <div class="wa__popup_heading">
-                <div class="wa__popup_title">Start a Conversation</div>
-                <div class="wa__popup_intro">Hi! Click one of our member below to chat on <strong>WhatsApp</strong></div>
-            </div>
-            <div class="wa__popup_content wa__popup_content_left">
-                <div class="wa__popup_notice">The team typically replies in a few minutes.</div>
-                
-                <div class="wa__popup_content_list">
-                    <!-- Member Item -->
-                     <div class="wa__popup_content_item">
-                        <!-- Link to WhatsApp API using the number from your JS config (+212689885266) -->
-                        <a target="_blank" href="https://api.whatsapp.com/send?phone=212689885266" rel="nofollow noopener noreferrer" class="wa__stt wa__stt_online">
-                            <div class="wa__popup_avatar">
-                                <div class="wa__cs_img_wrap" style="background: url('data:image/svg+xml;utf8,<svg width=\'48px\' height=\'48px\' class=\'nta-whatsapp-default-avatar\' version=\'1.1\' id=\'Layer_1\' xmlns=\'http://www.w3.org/2000/svg\' xmlns:xlink=\'http://www.w3.org/1999/xlink\' x=\'0px\' y=\'0px\' viewBox=\'0 0 512 512\' style=\'enable-background:new 0 0 512 512;\' xml:space=\'preserve\'><path style=\'fill:%23EDEDED;\' d=\'M0,512l35.31-128C12.359,344.276,0,300.138,0,254.234C0,114.759,114.759,0,255.117,0S512,114.759,512,254.234S395.476,512,255.117,512c-44.138,0-86.51-14.124-124.469-35.31L0,512z\'/><path style=\'fill:%2355CD6C;\' d=\'M137.71,430.786l7.945,4.414c32.662,20.303,70.621,32.662,110.345,32.662c115.641,0,211.862-96.221,211.862-213.628S371.641,44.138,255.117,44.138S44.138,137.71,44.138,254.234c0,40.607,11.476,80.331,32.662,113.876l5.297,7.945l-20.303,74.152L137.71,430.786z\'/><path style=\'fill:%23FEFEFE;\' d=\'M187.145,135.945l-16.772-0.883c-5.297,0-10.593,1.766-14.124,5.297c-7.945,7.062-21.186,20.303-24.717,37.959c-6.179,26.483,3.531,58.262,26.483,90.041s67.09,82.979,144.772,105.048c24.717,7.062,44.138,2.648,60.028-7.062c12.359-7.945,20.303-20.303,22.952-33.545l2.648-12.359c0.883-3.531-0.883-7.945-4.414-9.71l-55.614-25.6c-3.531-1.766-7.945-0.883-10.593,2.648l-22.069,28.248c-1.766,1.766-4.414,2.648-7.062,1.766c-15.007-5.297-65.324-26.483-92.69-79.448c-0.883-2.648-0.883-5.297,0.883-7.062l21.186-23.834c1.766-2.648,2.648-6.179,1.766-8.828l-25.6-57.379C193.324,138.593,190.676,135.945,187.145,135.945\'/></svg>') center center no-repeat; background-size: cover;"></div>
-                            </div>
-                            <div class="wa__popup_txt">
-                                <div class="wa__member_name">Support</div>
-                                <div class="wa__member_duty">Support</div>
-                                <div class="wa__member_status">Online</div>
-                            </div>
-                        </a>
-                     </div>
-                </div>
-            </div>
-        </div>
+<section class="sec" id="details">
+ <div class="wrap detail">
+  <div class="prose">
+   <ul class="facts rv-up"><li><small>Duration</small><b>2 hours</b></li><li><small>Group</small><b>Just you + coach</b></li><li><small>Level</small><b>All levels</b></li><li><small>Price</small><b>€35 pp</b></li></ul>
+   <div class="rv-up"><p class="eyebrow">Why this lesson</p><h2>Personal, focused, fast progress.</h2><p class="lede">Private coaching is for anyone who wants an instructor's full attention. Complete beginner or looking to improve your technique — you learn at your own pace and progress faster.</p><ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Individual attention</b><span>Your instructor focuses only on you.</span></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Faster learning</b><span>Get more waves and more feedback in every session.</span></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Flexible pace</b><span>Tailored to your goals and how comfortable you feel.</span></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Photos on request</b><span>Take home pictures of your surf.</span></span></li></ul></div>
+   
+   <h2 class="rv-up">How the session works</h2>
+   <ol class="roadmap rv-up"><li><h3>Meet & gear up at Samba Surf Shop <small>10–15 min</small></h3><p>Meet your instructor at the shop, get your wetsuit and choose the board that fits your level. Then you head to the beach together.</p></li><li><h3>Beach theory <small>10–15 min</small></h3><p>The basics on the sand: the pop-up, paddling and balance, ocean safety and how waves work.</p></li><li><h3>Hit the water <small>about 1.5 hours</small></h3><p>Into waist-deep water with your instructor. Practise paddling, standing up and catching waves — with help every step of the way.</p></li><li><h3>Break & feedback</h3><p>Relax, drink some water and get personal tips to improve your next session.</p></li><li><h3>Free surf time <small>optional, until the end of the day</small></h3><p>After the guided session you can keep the board and carry on practising on your own for as long as you like.</p></li></ol>
+   <h2 class="rv-up">What's included</h2>
+   <div class="inc rv-up"><div><h3>Included</h3><ul><li>Surfboard matched to your level</li><li>Wetsuit, leash and wax</li><li>Your own local surf coach</li><li>Ocean safety introduction</li><li>Board until the end of the day</li></ul></div><div class="no"><h3>Not included</h3><ul><li>Lunch</li><li>Beach towel</li><li>Hotel pickup & drop-off</li><li>Photos (available on request)</li></ul></div></div>
+   <h2 class="rv-up">What to bring</h2>
+   <ul class="chips rv-up" style="gap:8px"><li style="font-size:.9rem;padding:8px 14px">Swimwear (to wear under the wetsuit)</li><li style="font-size:.9rem;padding:8px 14px">Towel</li><li style="font-size:.9rem;padding:8px 14px">Sunscreen</li><li style="font-size:.9rem;padding:8px 14px">A bottle of water</li></ul>
+   <h2 class="rv-up">Captured moments</h2>
+   <div class="photos rv-up"><a href="../gallery.html"><img src="../images/private-surf-coaching/1.webp" alt="Surfer riding a wave during a private lesson" width="1271" height="1592" loading="lazy" decoding="async"></a><a href="../gallery.html"><img src="../images/private-surf-coaching/2.webp" alt="Private surf coaching in the whitewater" width="1270" height="1591" loading="lazy" decoding="async"></a><a href="../gallery.html"><img src="../images/open-group-session/18.webp" alt="Surfer standing up with coach watching" width="1512" height="1006" loading="lazy" decoding="async"></a><a href="../gallery.html"><img src="../images/open-group-session/12.webp" alt="Coach giving feedback in the water" width="1512" height="1006" loading="lazy" decoding="async"></a><a href="../gallery.html"><img src="../images/open-group-session/24.webp" alt="Surfer catching a wave in Taghazout" width="1512" height="1006" loading="lazy" decoding="async"></a></div>
+   <h2 class="rv-up">Common questions</h2>
+   <div class="faq"><details class="rv-up"><summary>Is a private lesson good for complete beginners?</summary><div class="faq__a"><p>Yes. With a coach just for you, beginners often stand up faster and feel more confident in the water.</p></div></details><details class="rv-up"><summary>Do I need to know how to swim?</summary><div class="faq__a"><p>Basic comfort in the water is enough. Beginner sessions happen in waist-deep water.</p></div></details><details class="rv-up"><summary>Where do we meet?</summary><div class="faq__a"><p>At Samba Surf Shop in Taghazout, where you&#x27;ll get your board and wetsuit.</p></div></details><details class="rv-up"><summary>Can I book several sessions?</summary><div class="faq__a"><p>Of course — tell us how many days you&#x27;re here and we&#x27;ll plan your sessions on WhatsApp.</p></div></details></div>
+  </div>
+  <aside class="pcard rv-up" aria-label="Price and booking">
+   <span class="pcard__badge">Special price</span><div class="pcard__price"><s>€50</s>€35</div><p class="pcard__per">per person · 2 hours</p>
+   <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Surfboard matched to your level</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Wetsuit, leash and wax</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Your own local surf coach</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ocean safety introduction</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Board until the end of the day</span></li></ul>
+   <a class="btn btn--wa" href="https://wa.me/212689885266?text=Hi%20Samba%21%20I%27d%20like%20to%20book%20the%20Private%20Surf%20Lesson%20%281%3A1%29." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.4z"/></svg> Book on WhatsApp</a>
+   <a class="btn btn--ghost" href="../contact.html?service=private#book">Choose a date</a>
+   <p class="pcard__small">No payment now · We confirm on WhatsApp</p>
+  </aside>
+ </div>
+</section>
+<section class="sec sec--white" id="reviews">
+ <div class="wrap rv">
+  <div class="rv-up">
+   <p class="eyebrow">Guest reviews</p>
+   <h2>Loved by surfers in Taghazout</h2>
+   <div class="rv__live" data-gr-summary hidden>
+    <div class="rv__score" data-gr="rating"></div>
+    <div class="gstars gstars--lg" data-gr="stars" role="img"></div>
+    <p class="rv__based">Based on <b data-gr="count"></b> Google reviews</p>
+    <p class="rv__sync"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Live from Google · updated daily</span></p>
+   </div>
+   <p class="lede" data-gr-fallback>Hundreds of guests have shared their experience with Samba. Read their reviews on Google and Tripadvisor.</p>
+   <div class="actions"><a class="btn btn--primary" data-gr-link href="https://maps.app.goo.gl/He7owQdCey4B1HmE9" target="_blank" rel="noopener">See all Google reviews <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--line" href="https://www.tripadvisor.com/AttractionProductReview-g1554848-d27540474-Surf_Lessons_in_Taghazout_2_Hours-Taghazout_Souss_Massa.html" target="_blank" rel="noopener">Tripadvisor</a></div>
+   <p class="rv__write" data-gr-write hidden><a href="#" target="_blank" rel="noopener">Surfed with us? Leave a Google review →</a></p>
+  </div>
+  <div class="quotes" data-gr-list data-gr-limit="2"><figure class="quote rv-up"><blockquote translate="no">“I took a few lessons with Samba Surf, especially with Younes — amazing experience! If you want to learn or improve surfing in a supportive and fun environment, I highly recommend checking them out!”</blockquote><figcaption><i aria-hidden="true">HL</i><span><b translate="no">Halima Laouadi</b><span>Surf lessons</span></span></figcaption></figure><figure class="quote rv-up"><blockquote translate="no">“We had an amazing time in Taghazout and the Samba surf shop helped a lot — we came back every time. Sofien was the kindest and always happy to help. Now we have hoodies to keep us warm from high-quality fabric.”</blockquote><figcaption><i aria-hidden="true">EM</i><span><b translate="no">Ema M.</b><span>Surf shop</span></span></figcaption></figure></div>
+ </div>
+</section>
+<section class="sec sec--sand"><div class="wrap"><div class="sec-head"><div class="rv-up"><p class="eyebrow">You might also like</p><h2>More ways to ride</h2></div></div><div class="grid grid--3"><article class="card rv-up" data-d="1">
+ <div class="card__img"><img src="../images/private-group-surf/1.webp" alt="Couple taking a private group surf lesson in Taghazout" width="1280" height="853" loading="lazy" decoding="async"><span class="card__tag">Friends & family</span></div>
+ <div class="card__body">
+  <h3><a class="card__link" href="../courses/private-group-surf.html">Private Group Surf Lesson</a></h3>
+  <p>A session just for your crew — couples, families or friends learning together at your own pace.</p>
+  <ul class="chips"><li>2 hours</li><li>Your group only</li><li>All levels</li></ul>
+  <div class="card__foot"><div class="price"><s>€43</s>€30<small>per person</small></div><span class="link-arrow">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+ </div>
+</article><article class="card rv-up" data-d="2">
+ <div class="card__img"><img src="../images/open-group-session/17.webp" alt="Intermediate surfer riding a green wave in Taghazout" width="1512" height="1006" loading="lazy" decoding="async"><span class="card__tag">Level up</span></div>
+ <div class="card__body">
+  <h3><a class="card__link" href="../courses/intermediate-surf-lessons.html">Intermediate Surf Lesson</a></h3>
+  <p>Already standing up? Move from whitewater to green waves, learn to angle, turn and read the lineup.</p>
+  <ul class="chips"><li>You can already stand up</li></ul>
+  <div class="card__foot"><div class="price price--ask">Price on request<small>Message us for details</small></div><span class="link-arrow">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+ </div>
+</article><article class="card rv-up" data-d="3">
+ <div class="card__img"><img src="../images/open-group-session/8.webp" alt="Surfer on a clean wave at a point break near Taghazout" width="1500" height="1000" loading="lazy" decoding="async"><span class="card__tag">For surfers</span></div>
+ <div class="card__body">
+  <h3><a class="card__link" href="../courses/surf-guiding.html">Surf Guiding</a></h3>
+  <p>You surf already — we know where it's breaking. Local knowledge of the spots, tides and conditions around Taghazout.</p>
+  <ul class="chips"><li>Independent surfers</li></ul>
+  <div class="card__foot"><div class="price price--ask">Price on request<small>Message us for details</small></div><span class="link-arrow">Details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+ </div>
+</article></div></div></section>
+<section class="sec " id="book">
+ <div class="wrap book">
+  <div class="book__side rv-up">
+   <p class="eyebrow">Easy booking</p>
+   <h2>Your next wave is one message away.</h2>
+   <p class="lede">No accounts, no payment forms. Tell us what you'd like to do and we'll confirm on WhatsApp — usually within a few minutes.</p>
+   <ul class="ticks">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Fill in 30 seconds</b><span>Lesson, date, number of people.</span></span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>Opens WhatsApp, ready to send</b><span>Your details are already written for you.</span></span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><b>We confirm your spot</b><span>No payment needed to send a request.</span></span></li>
+   </ul>
+   <p class="muted" style="font-size:.95rem">Prefer to talk? Call <a class="link-arrow" href="tel:+212689885266">+212 689 885 266</a></p>
+  </div>
+  <form id="bookForm" class="form rv-up" novalidate>
+ <h3>Book your session</h3>
+ <p class="muted" style="font-size:.94rem;margin:0">Pick your lesson and date. Your request opens in WhatsApp, already filled in — just press send.</p>
+ <div class="fgrid">
+  <div class="field full"><label for="bf-service">Lesson or activity</label><select id="bf-service" required><optgroup label="Surf lessons"><option value="beginner" data-price="25" data-surf="1">Beginner Group Surf Lesson</option><option value="intermediate" data-price="0" data-surf="1">Intermediate Surf Lesson</option><option value="private" data-price="35" data-surf="1" selected>Private Surf Lesson (1:1)</option><option value="private-group" data-price="30" data-surf="1">Private Group Surf Lesson</option><option value="guiding" data-price="0" data-surf="1">Surf Guiding</option></optgroup><optgroup label="Activities"><option value="sandboarding" data-price="25" data-surf="0">Sandboarding & Sunset Dunes Tour</option><option value="paradise" data-price="30" data-surf="0">Paradise Valley Trip</option><option value="surfskate" data-price="20" data-surf="0">Surf Skate Lesson</option></optgroup></select></div>
+  <div class="field"><label for="bf-date">Preferred date</label><input id="bf-date" type="date" required></div>
+  <div class="field"><label for="bf-time">Preferred time</label><select id="bf-time"><option>Morning</option><option>Afternoon</option><option selected>Flexible</option></select></div>
+  <div class="field"><label for="bf-people">Number of people</label><div class="stepper"><button type="button" data-step="-" aria-label="One less person">−</button><input id="bf-people" type="number" inputmode="numeric" min="1" max="30" value="1" required><button type="button" data-step="+" aria-label="One more person">+</button></div></div>
+  <div class="field" id="bf-level-wrap"><label for="bf-level">Surf level</label><select id="bf-level"><option>Never surfed</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+  <div class="field full"><label for="bf-name">Your name</label><input id="bf-name" type="text" autocomplete="name" placeholder="First and last name" required></div>
+  <div class="field full"><label for="bf-notes">Anything we should know? <span class="muted" style="font-weight:500">(optional)</span></label><textarea id="bf-notes" placeholder="Questions, ages of kids, where you're staying…"></textarea></div>
+ </div>
+ <div class="estimate"><span id="bf-est-lbl">Estimated total</span><b id="bf-est">€25</b></div>
+ <button class="btn btn--wa btn--block" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.4z"/></svg> Send request on WhatsApp</button>
+ <p class="form__note">This is a booking request — we confirm availability on WhatsApp. No payment needed now.</p>
+</form>
+ </div>
+</section>
+</main>
+<footer class="ftr">
+ <div class="wrap">
+  <div class="ftr__top">
+   <div class="ftr__brand">
+    <img src="../images/samba-logo-sm.webp" alt="Samba Surf Shop Taghazout" width="440" height="185" loading="lazy">
+    <p>Surf school and surf shop run by a local crew in Taghazout, Morocco. Lessons for every level, board rental and adventures beyond the waves.</p>
+    <div class="social">
+     <a href="https://www.instagram.com/sambasurfshop" target="_blank" rel="noopener" aria-label="Samba Surf on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+     <a href="https://maps.app.goo.gl/He7owQdCey4B1HmE9" target="_blank" rel="noopener" aria-label="Samba Surf on Google Maps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></a>
+     <a href="https://www.tripadvisor.com/AttractionProductReview-g1554848-d27540474-Surf_Lessons_in_Taghazout_2_Hours-Taghazout_Souss_Massa.html" target="_blank" rel="noopener" aria-label="Samba Surf on Tripadvisor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="7" cy="13" r="4"/><circle cx="17" cy="13" r="4"/><circle cx="7" cy="13" r="1" fill="currentColor"/><circle cx="17" cy="13" r="1" fill="currentColor"/><path d="M3 9c2.5-2.5 5.5-3.5 9-3.5S18.5 6.5 21 9"/></svg></a>
+     <a href="https://wa.me/212689885266?text=Hi%20Samba%21" target="_blank" rel="noopener" aria-label="Chat with Samba Surf on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.4z"/></svg></a>
     </div>
-
-    <!-- 
-      ============================================================
-      MOBILE STICKY BOTTOM BAR (Conversion)
-      ============================================================
-    -->
-    <div class="fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 p-4 lg:hidden z-50 flex items-center justify-between shadow-2xl safe-area-pb">
-        <div>
-            <p class="text-xs text-gray-500">Total Price</p>
-            <p class="text-2xl font-black text-primary">35€</p>
-        </div>
-        <p class="text-[10px] text-gray-400 font-medium">/ per person</p>
-        <button class="bg-primary text-white font-bold px-8 py-3 rounded-xl shadow-lg hover:bg-primary-dark transition-colors flex items-center gap-2">
-            Book Now <i data-lucide="arrow-right" class="w-4 h-4"></i>
-        </button>
-    </div>
-
-    <!-- Scripts -->
-    <script>
-        // Init Icons
-        lucide.createIcons();
-
-        // Prevent FOUC
-        document.addEventListener('DOMContentLoaded', () => {
-            document.documentElement.classList.add('loaded');
-        });
-
-        // Navbar Scroll Effect
-        const navbar = document.getElementById('navbar');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('bg-black/90', 'backdrop-blur-md', 'shadow-lg');
-                navbar.classList.remove('py-4');
-                navbar.classList.add('py-3');
-            } else {
-                navbar.classList.remove('bg-black/90', 'backdrop-blur-md', 'shadow-lg', 'py-3');
-                navbar.classList.add('py-4');
-            }
-        });
-
-        /* WHATSSAP BUTTON */
-
-document.querySelector('.wa__btn_popup').addEventListener('click', function() {
-            const chatBox = document.querySelector('.wa__popup_chat_box');
-            const btn = this;
-            
-            if (chatBox.classList.contains('wa__active')) {
-                // Close Animation
-                chatBox.classList.remove('wa__active');
-                btn.classList.remove('wa__active');
-                
-                // Reset pending states after animation
-                setTimeout(() => {
-                    chatBox.classList.remove('wa__pending');
-                    chatBox.classList.remove('wa__lauch');
-                }, 400);
-            } else {
-                // Open Animation
-                chatBox.classList.add('wa__pending');
-                chatBox.classList.add('wa__active');
-                btn.classList.add('wa__active');
-                
-                // Launch inner items slightly after box opens
-                setTimeout(() => {
-                    chatBox.classList.add('wa__lauch');
-                }, 100);
-            }
-        });
-        
-    </script>
-
-    <script src="../js/animation.js"></script>
-
-
+   </div>
+   <div><h4>Surf lessons</h4><ul><li><a href="../courses/open-group-session.html">Beginner group lessons</a></li><li><a href="../courses/intermediate-surf-lessons.html">Intermediate lessons</a></li><li><a href="../courses/private-surf-coaching.html">Private lessons (1:1)</a></li><li><a href="../courses/private-group-surf.html">Private group lessons</a></li><li><a href="../courses/surf-guiding.html">Surf guiding</a></li><li><a href="../surf-packages.html">Compare lessons</a></li></ul></div>
+   <div><h4>Explore</h4><ul><li><a href="../activities/sand-dunes.html">Sandboarding</a></li><li><a href="../activities/paradise-valley.html">Paradise Valley</a></li><li><a href="../activities/surf-skate.html">Surf skate</a></li><li><a href="../learn-to-surf-taghazout.html">Learn to surf in Taghazout</a></li><li><a href="../about.html">About us</a></li><li><a href="../gallery.html">Gallery</a></li><li><a href="../faq.html">FAQ</a></li></ul></div>
+   <div><h4>Visit &amp; contact</h4><ul>
+    <li><a href="https://maps.app.goo.gl/He7owQdCey4B1HmE9" target="_blank" rel="noopener">Samba Surf Shop<br>Taghazout, Agadir — Morocco</a></li>
+    <li><a href="tel:+212689885266">+212 689 885 266</a></li>
+    <li><a href="mailto:sambasurfshop@gmail.com">sambasurfshop@gmail.com</a></li>
+    <li>Open daily · 9:00–22:00</li>
+    <li class="ftr__find">Find us on <a href="https://maps.app.goo.gl/He7owQdCey4B1HmE9" target="_blank" rel="noopener">Google Maps</a> · <a href="https://www.tripadvisor.com/AttractionProductReview-g1554848-d27540474-Surf_Lessons_in_Taghazout_2_Hours-Taghazout_Souss_Massa.html" target="_blank" rel="noopener">Tripadvisor</a></li>
+   </ul></div>
+  </div>
+  <div class="ftr__bot"><span>© <span id="yr">2026</span> Samba Surf Shop &amp; School · Taghazout, Morocco</span><span><a href="../contact.html">Contact</a> · <a href="../sitemap.xml">Sitemap</a></span></div>
+ </div>
+</footer>
+<a class="wa" href="https://wa.me/212689885266?text=Hi%20Samba%21%20I%27d%20like%20to%20book%20a%20surf%20lesson." target="_blank" rel="noopener" aria-label="Book on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.4z"/></svg><span class="wa__txt">Book on WhatsApp</span><span class="wa__dot" aria-hidden="true"></span></a>
+<script src="../js/samba.js?v=13" defer></script>
 </body>
 </html>
