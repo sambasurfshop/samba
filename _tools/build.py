@@ -17,8 +17,7 @@ GREVIEWS = "https://www.google.com/search?q=Samba+Surf+Shop+School+Taghazout+rev
 ADDRESS = "N° 0 Route Taghazoute, 5 Quartier Tagh, Taghazout 80505, Morocco"
 GA = "G-E30N6N1DLK"
 ADS = "AW-17595297428"
-# Consent Mode: these regions start as "denied" until the visitor accepts (EU/EEA, UK, Switzerland)
-EEA = json.dumps(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]).replace('"', "'")   # Google Ads tag (conversions are sent from js/samba.js)
+# Consent Mode: every visitor starts as "denied" until they accept the banner
 GYG = ""      # GetYourGuide listing URL — add when confirmed by the owner
 VIATOR = ""   # Viator listing URL — add when confirmed by the owner
 TODAY = "2026-11-16"
@@ -206,8 +205,7 @@ def head(R, path, title, desc, og_img="images/og-samba-surf-lesson.jpg", schema=
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="{R}css/samba.css?v=11">
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}
-gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:{EEA}}});
-gtag('consent','default',{{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}});
+gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500}});
 try{{var ck=JSON.parse(localStorage.getItem('samba_consent_v1')||'null');if(ck&&Date.now()-ck.t<15724800000){{var cv=ck.g?'granted':'denied';gtag('consent','update',{{ad_storage:cv,ad_user_data:cv,ad_personalization:cv,analytics_storage:cv}});}}}}catch(e){{}}
 gtag('set','ads_data_redaction',true);
 gtag('js',new Date());gtag('config','{GA}');gtag('config','{ADS}');</script>
