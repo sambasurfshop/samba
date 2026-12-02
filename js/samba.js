@@ -11,15 +11,35 @@
     level: "Niveau de surf", name: "Nom", notes: "Remarques", avail: "Est-ce disponible ?",
     estimate: "Total estimé", person: "personne", persons: "personnes", onRequest: "Sur demande", confirm: "Nous confirmons le prix sur WhatsApp",
     reviews: "avis Google", onGoogle: "sur Google", rated: function (r) { return "Note de " + r + " sur 5"; },
-    more: "Lire la suite", less: "Réduire", review: "Avis Google", user: "Utilisateur Google"
+    more: "Lire la suite", less: "Réduire", review: "Avis Google", user: "Utilisateur Google",
+    ckMsg: "Nous utilisons des cookies Google Analytics et Google Ads pour mesurer notre site et nos annonces. Vous pouvez les accepter ou les refuser.",
+    ckAccept: "Accepter", ckReject: "Refuser", ckMore: "Politique de confidentialité", ckLink: "confidentialite.html", ckLabel: "Choix des cookies"
   } : {
     hi: "Hi Samba! I'd like to book:", date: "Date", flexible: "Flexible", time: "Time", people: "People",
     level: "Surf level", name: "Name", notes: "Notes", avail: "Is this available?",
     estimate: "Estimated total", person: "person", persons: "people", onRequest: "On request", confirm: "We'll confirm the price on WhatsApp",
     reviews: "Google reviews", onGoogle: "on Google", rated: function (r) { return "Rated " + r + " out of 5"; },
-    more: "Read more", less: "Show less", review: "Google review", user: "Google user"
+    more: "Read more", less: "Show less", review: "Google review", user: "Google user",
+    ckMsg: "We use Google Analytics and Google Ads cookies to measure our website and ads. You can accept or reject them.",
+    ckAccept: "Accept", ckReject: "Reject", ckMore: "Privacy policy", ckLink: "privacy.html", ckLabel: "Cookie choice"
   };
   function euro(n) { return IS_FR ? n + " €" : "€" + n; }
+
+  /* Google Ads conversions (labels from the Google Ads account; one tap = one conversion) */
+  var ADS_CONV = {
+    booking: "AW-17595297428/HHQZCMmD5sMdEJTdi8ZB",   // Booking request (WhatsApp form) - primary
+    whatsapp: "AW-17595297428/IgcyCLu-w5IdEJTdi8ZB",  // WhatsApp click (direct) - secondary
+    phone: "AW-17595297428/1Dx6CNPl58MdEJTdi8ZB"      // Phone click - secondary
+  };
+  var adsLast = {};
+  function adsConversion(kind, done) {
+    var now = Date.now();
+    if (typeof window.gtag !== "function" || (adsLast[kind] && now - adsLast[kind] < 2000)) { if (done) done(); return; }
+    adsLast[kind] = now;
+    var p = { send_to: ADS_CONV[kind], transport_type: "beacon" };
+    if (done) p.event_callback = done;
+    window.gtag("event", "conversion", p);
+  }
   document.documentElement.classList.add("js");
 
   /* Header: solid background after scrolling */
@@ -91,6 +111,8 @@
     else if (/maps\.app\.goo\.gl|google\.[a-z.]+\/maps/.test(h)) ev = "directions_click";
     else if (/tripadvisor|getyourguide|viator|instagram/.test(h)) ev = "profile_click";
     if (ev) window.gtag("event", ev, { link_text: (a.textContent || a.getAttribute("aria-label") || "").trim().slice(0, 60), link_url: h.slice(0, 100), page_path: location.pathname });
+    if (ev === "whatsapp_click" && !a.closest("#bookForm")) adsConversion("whatsapp");
+    else if (ev === "phone_click") adsConversion("phone");
   });
 
   /* Booking form -> WhatsApp */
@@ -155,7 +177,11 @@
       lines.push("", TXT.avail);
       var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n"));
       if (typeof window.gtag === "function") window.gtag("event", "booking_form_submit", { service: opt.value });
-      window.location.href = url;
+      // Count the booking request in Google Ads, then open WhatsApp (never waits more than 0.8 s)
+      var opened = false;
+      var openWa = function () { if (opened) return; opened = true; window.location.href = url; };
+      adsConversion("booking", openWa);
+      setTimeout(openWa, 800);
     });
   }
 
@@ -322,4 +348,39 @@
   })();
 
   var y = document.getElementById("yr"); if (y) y.textContent = new Date().getFullYear();
+  /* ---------- Cookie consent (Google Consent Mode v2; defaults are set in <head>) ---------- */
+  (function () {
+    var KEY = "samba_consent_v1", AGE = 1000 * 60 * 60 * 24 * 182;
+    function saved() {
+      try { var c = JSON.parse(localStorage.getItem(KEY) || "null"); if (c && Date.now() - c.t < AGE) return c; } catch (e) {}
+      return null;
+    }
+    function choose(granted) {
+      try { localStorage.setItem(KEY, JSON.stringify({ g: granted, t: Date.now() })); } catch (e) {}
+      var v = granted ? "granted" : "denied";
+      if (typeof window.gtag === "function") window.gtag("consent", "update", { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
+      var b = document.getElementById("ck"); if (b) b.parentNode.removeChild(b);
+    }
+    function show() {
+      if (document.getElementById("ck")) return;
+      var root = (SCRIPT_SRC || "").replace(/js\/samba\.js.*$/, "");
+      var link = root + (IS_FR ? "fr/" : "") + TXT.ckLink;
+      var b = document.createElement("div");
+      b.id = "ck"; b.className = "ck"; b.setAttribute("role", "region"); b.setAttribute("aria-label", TXT.ckLabel);
+      var p = document.createElement("p"); p.textContent = TXT.ckMsg + " ";
+      var a = document.createElement("a"); a.href = link; a.textContent = TXT.ckMore; p.appendChild(a);
+      var btns = document.createElement("div"); btns.className = "ck__btns";
+      var no = document.createElement("button"); no.type = "button"; no.className = "btn btn--ghost btn--sm"; no.textContent = TXT.ckReject;
+      var yes = document.createElement("button"); yes.type = "button"; yes.className = "btn btn--primary btn--sm"; yes.textContent = TXT.ckAccept;
+      no.addEventListener("click", function () { choose(false); });
+      yes.addEventListener("click", function () { choose(true); });
+      btns.appendChild(no); btns.appendChild(yes);
+      b.appendChild(p); b.appendChild(btns);
+      document.body.appendChild(b);
+    }
+    document.querySelectorAll("[data-consent-open]").forEach(function (l) {
+      l.addEventListener("click", function (e) { e.preventDefault(); show(); });
+    });
+    if (!saved()) show();
+  })();
 })();

@@ -16,6 +16,7 @@ FR = {
  "faq.html": "fr/faq.html",
  "contact.html": "fr/contact-reservation.html",
  "learn-to-surf-taghazout.html": "fr/apprendre-le-surf-taghazout.html",
+ "privacy.html": "fr/confidentialite.html",
 }
 SITE = "https://sambasurfshop.com"
 def public(path):

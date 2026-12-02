@@ -16,6 +16,9 @@ TRIP = "https://www.tripadvisor.com/AttractionProductReview-g1554848-d27540474-S
 GREVIEWS = "https://www.google.com/search?q=Samba+Surf+Shop+School+Taghazout+reviews"
 ADDRESS = "N° 0 Route Taghazoute, 5 Quartier Tagh, Taghazout 80505, Morocco"
 GA = "G-E30N6N1DLK"
+ADS = "AW-17595297428"
+# Consent Mode: these regions start as "denied" until the visitor accepts (EU/EEA, UK, Switzerland)
+EEA = json.dumps(["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]).replace('"', "'")   # Google Ads tag (conversions are sent from js/samba.js)
 GYG = ""      # GetYourGuide listing URL — add when confirmed by the owner
 VIATOR = ""   # Viator listing URL — add when confirmed by the owner
 TODAY = "2026-11-16"
@@ -201,9 +204,14 @@ def head(R, path, title, desc, og_img="images/og-samba-surf-lesson.jpg", schema=
 {pre}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="{R}css/samba.css?v=10">
+<link rel="stylesheet" href="{R}css/samba.css?v=11">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}
+gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500,region:{EEA}}});
+gtag('consent','default',{{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'}});
+try{{var ck=JSON.parse(localStorage.getItem('samba_consent_v1')||'null');if(ck&&Date.now()-ck.t<15724800000){{var cv=ck.g?'granted':'denied';gtag('consent','update',{{ad_storage:cv,ad_user_data:cv,ad_personalization:cv,analytics_storage:cv}});}}}}catch(e){{}}
+gtag('set','ads_data_redaction',true);
+gtag('js',new Date());gtag('config','{GA}');gtag('config','{ADS}');</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA}');</script>
 {sch}</head>
 '''
 
@@ -281,11 +289,11 @@ def footer(R):
     <li class="ftr__find">Find us on <a href="{MAPS}" target="_blank" rel="noopener">Google Maps</a> · <a href="{TRIP}" target="_blank" rel="noopener">Tripadvisor</a>{(' · <a href="' + GYG + '" target="_blank" rel="noopener">GetYourGuide</a>') if GYG else ''}{(' · <a href="' + VIATOR + '" target="_blank" rel="noopener">Viator</a>') if VIATOR else ''}</li>
    </ul></div>
   </div>
-  <div class="ftr__bot"><span>© <span id="yr">2026</span> Samba Surf Shop &amp; School · Taghazout, Morocco</span><span><a href="{lk('contact.html')}">Contact</a> · <a href="{lk('sitemap.xml')}">Sitemap</a></span></div>
+  <div class="ftr__bot"><span>© <span id="yr">2026</span> Samba Surf Shop &amp; School · Taghazout, Morocco</span><span><a href="{lk('contact.html')}">Contact</a> · <a href="{lk('privacy.html')}">Privacy</a> · <a href="#" data-consent-open>Cookie settings</a> · <a href="{lk('sitemap.xml')}">Sitemap</a></span></div>
  </div>
 </footer>
 <a class="wa" href="{wa("Hi Samba! I'd like to book a surf lesson.")}" target="_blank" rel="noopener" aria-label="Book on WhatsApp">{I['wa']}<span class="wa__txt">Book on WhatsApp</span><span class="wa__dot" aria-hidden="true"></span></a>
-<script src="{R}js/samba.js?v=13" defer></script>
+<script src="{R}js/samba.js?v=14" defer></script>
 </body>
 </html>
 '''
@@ -1075,6 +1083,32 @@ def guide():
     h += footer(R)
     write(p, h)
 
+def privacy():
+    p, R = "privacy.html", ""
+    h = head(R, p, "Privacy Policy | Samba Surf Shop & School, Taghazout",
+             "How Samba Surf Shop & School handles your data: booking requests on WhatsApp, Google Analytics, Google Ads cookies and your choices.",
+             schema=[crumbs_schema([("Home", ""), ("Privacy policy", p)])])
+    h += header(R, p)
+    h += phero(R, [("Privacy policy", None)], "Your data", "Privacy policy", "How we handle your information when you visit our website or book a surf lesson.",
+               "images/open-group-session/2.webp", "Surf students getting ready on the beach in Taghazout")
+    sec = lambda t, body: f'<h2>{t}</h2>{body}'
+    body = (
+        f'<p><strong>Last updated:</strong> [TO CONFIRM: publication date]</p>'
+        + sec("Who we are", f'<p>Samba Surf Shop &amp; School, {esc(ADDRESS)}. We are responsible for the personal data collected through sambasurfshop.com.</p><p>Email: {EMAIL}</p><p>Phone and WhatsApp: {PHONE}</p>')
+        + sec("Booking requests", '<p>Our booking form does not send or store anything on our website. When you press the WhatsApp button, your phone or computer opens WhatsApp with a message you can edit before sending. We only receive what you choose to send us, such as your name, dates, group size and surf level, and we use it to answer you and organise your lesson.</p>')
+        + sec("Messages and calls", '<p>If you contact us by WhatsApp, phone or email, we use your details to reply to you and manage your booking.</p>')
+        + sec("Website measurement", '<p>With your consent, we use Google Analytics to understand how visitors use our website, for example which pages are viewed, the type of device and the approximate country.</p>')
+        + sec("Advertising measurement", '<p>With your consent, Google Ads cookies tell us whether a visit from one of our ads led to a booking request, a WhatsApp message or a phone call.</p>')
+        + sec("Google reviews on our website", '<p>The Google reviews shown on our website are copied once a day from our own Google Business Profile and stored on our website. Your browser does not contact Google to display them.</p>')
+        + sec("Your cookie choice", '<p>On your first visit, a banner asks whether you accept Google Analytics and Google Ads cookies. If you reject them, these cookies are not used, and Google only receives limited signals without cookies. You can change your choice at any time with the Cookie settings link at the bottom of every page.</p>')
+        + sec("Who receives data", '<ul><li>Google, for Google Analytics and Google Ads, under the Google Privacy Policy.</li><li>WhatsApp, when you choose to contact us on WhatsApp.</li><li>GitHub, which hosts our website and may keep technical logs such as IP addresses for security.</li></ul><p>We do not sell your personal data.</p>')
+        + sec("How long we keep data", '<p>Booking messages: [TO CONFIRM]. Google Analytics data: [TO CONFIRM].</p>')
+        + sec("Your rights", f'<p>You can ask us to access, correct or delete your personal data, or object to its use, by writing to {EMAIL}. Visitors from the European Union also have rights under the GDPR, including the right to complain to their data protection authority. In Morocco, personal data is protected by Law 09-08, supervised by the CNDP.</p>')
+    )
+    h += f'<section class="sec"><div class="wrap prose" style="max-width:820px">{body}</div></section>\n'
+    h += footer(R)
+    write(p, h)
+
 def seo_files():
     pages = ["", "surf-packages.html", "courses/open-group-session.html", "courses/intermediate-surf-lessons.html", "courses/private-surf-coaching.html",
              "courses/private-group-surf.html", "courses/surf-guiding.html", "activities.html", "activities/sand-dunes.html", "activities/paradise-valley.html",
@@ -1097,5 +1131,5 @@ def seo_files():
     m.update({"background_color": "#FFFAF0", "theme_color": "#14110F", "description": "Surf school and surf shop in Taghazout, Morocco."})
     write("site.webmanifest", json.dumps(m, indent=2))
 
-home(); lesson_pages(); activity_pages(); lessons_hub(); activities_hub(); about(); faq_page(); gallery(); contact(); guide(); seo_files()
+home(); lesson_pages(); activity_pages(); lessons_hub(); activities_hub(); about(); faq_page(); gallery(); contact(); guide(); privacy(); seo_files()
 print("built")
