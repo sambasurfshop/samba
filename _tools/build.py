@@ -1091,7 +1091,7 @@ def privacy():
                "images/open-group-session/2.webp", "Surf students getting ready on the beach in Taghazout")
     sec = lambda t, body: f'<h2>{t}</h2>{body}'
     body = (
-        f'<p><strong>Last updated:</strong> [TO CONFIRM: publication date]</p>'
+        f'<p><strong>Last updated:</strong> 2 December 2026</p>'
         + sec("Who we are", f'<p>Samba Surf Shop &amp; School, {esc(ADDRESS)}. We are responsible for the personal data collected through sambasurfshop.com.</p><p>Email: {EMAIL}</p><p>Phone and WhatsApp: {PHONE}</p>')
         + sec("Booking requests", '<p>Our booking form does not send or store anything on our website. When you press the WhatsApp button, your phone or computer opens WhatsApp with a message you can edit before sending. We only receive what you choose to send us, such as your name, dates, group size and surf level, and we use it to answer you and organise your lesson.</p>')
         + sec("Messages and calls", '<p>If you contact us by WhatsApp, phone or email, we use your details to reply to you and manage your booking.</p>')
@@ -1100,7 +1100,7 @@ def privacy():
         + sec("Google reviews on our website", '<p>The Google reviews shown on our website are copied once a day from our own Google Business Profile and stored on our website. Your browser does not contact Google to display them.</p>')
         + sec("Your cookie choice", '<p>On your first visit, a banner asks whether you accept Google Analytics and Google Ads cookies. If you reject them, these cookies are not used, and Google only receives limited signals without cookies. You can change your choice at any time with the Cookie settings link at the bottom of every page.</p>')
         + sec("Who receives data", '<ul><li>Google, for Google Analytics and Google Ads, under the Google Privacy Policy.</li><li>WhatsApp, when you choose to contact us on WhatsApp.</li><li>GitHub, which hosts our website and may keep technical logs such as IP addresses for security.</li></ul><p>We do not sell your personal data.</p>')
-        + sec("How long we keep data", '<p>Booking messages: [TO CONFIRM]. Google Analytics data: [TO CONFIRM].</p>')
+        + sec("How long we keep data", '<p>Booking messages stay in our WhatsApp until you ask us to delete them. You can request deletion at any time.</p><p>Google Analytics keeps detailed visit data for 2 months and visitor-level data for 14 months. This period restarts if you visit our website again.</p>')
         + sec("Your rights", f'<p>You can ask us to access, correct or delete your personal data, or object to its use, by writing to {EMAIL}. Visitors from the European Union also have rights under the GDPR, including the right to complain to their data protection authority. In Morocco, personal data is protected by Law 09-08, supervised by the CNDP.</p>')
     )
     h += f'<section class="sec"><div class="wrap prose" style="max-width:820px">{body}</div></section>\n'
