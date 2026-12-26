@@ -599,3 +599,11 @@ p{margin:0 0 1em}
   .ck-on .hero__lede,.ck-on .phero__in>p:not(.eyebrow){display:none}
   .ck-on .hero__in{transform:translateY(calc(0px - var(--ck-h,0px)))}
 }
+
+/* Short 2-3 column tables on guide pages: fit a phone without sideways scrolling */
+.prose .cmp--s{min-width:0}.cmp--s thead th{width:auto}.cmp--s tbody th{width:auto;font-size:.95rem;text-transform:none;letter-spacing:0;color:var(--black)}.cmp--s th a,.cmp--s td a{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:600px){.cmp--s th,.cmp--s td{padding:12px 10px}.cmp--s{font-size:.9rem}}
+
+/* Quick links under the lessons on the home page */
+.quick{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}.quick b{flex-basis:100%}.quick a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font-weight:600}.quick a:hover{border-color:var(--orange)}
+.prose>p a,.faq__a a{text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px;font-weight:600}
