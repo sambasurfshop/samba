@@ -40,6 +40,31 @@
     if (done) p.event_callback = done;
     window.gtag("event", "conversion", p);
   }
+
+  /* Where the visitor came from, shown as "Ref: ..." in the WhatsApp message, so a chat can be matched to a booking.
+     Nothing is stored: the code only travels in the page address (?src=...). Partners can use e.g. ?src=azoul */
+  var REF = (function () {
+    var q = new URLSearchParams(location.search), src = (q.get("src") || "").toLowerCase();
+    if (/^[a-z0-9-]{2,16}$/.test(src)) return src;
+    if (q.get("gclid") || q.get("gbraid") || q.get("wbraid")) return "ad";
+    if (/gbp|gmb|maps/i.test([q.get("utm_source"), q.get("utm_medium"), q.get("utm_campaign")].join(" "))) return "maps";
+    if (/^https?:\/\/(www\.)?(google|bing|duckduckgo|ecosia)\.[a-z.]+(\/|$)/i.test(document.referrer)) return "search";
+    return "";
+  })();
+  function refLine() { return REF ? "Ref: " + REF.toUpperCase() : ""; }
+  if (REF) {
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(function (a) {
+      try {
+        var u = new URL(a.href), t = u.searchParams.get("text") || "";
+        a.href = u.origin + u.pathname + "?text=" + encodeURIComponent((t ? t + "\n\n" : "") + refLine());
+      } catch (e) {}
+    });
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a[href]");
+      if (!a || a.origin !== location.origin || a.hasAttribute("download") || (a.getAttribute("href") || "").charAt(0) === "#") return;
+      try { var u = new URL(a.href); u.searchParams.set("src", REF); a.href = u.href; } catch (err) {}
+    }, true);
+  }
   document.documentElement.classList.add("js");
 
   /* Header: solid background after scrolling */
@@ -110,7 +135,7 @@
     else if (h.indexOf("mailto:") === 0) ev = "email_click";
     else if (/maps\.app\.goo\.gl|google\.[a-z.]+\/maps/.test(h)) ev = "directions_click";
     else if (/tripadvisor|getyourguide|viator|instagram/.test(h)) ev = "profile_click";
-    if (ev) window.gtag("event", ev, { link_text: (a.textContent || a.getAttribute("aria-label") || "").trim().slice(0, 60), link_url: h.slice(0, 100), page_path: location.pathname });
+    if (ev) window.gtag("event", ev, { lead_source: REF || "direct", link_text: (a.textContent || a.getAttribute("aria-label") || "").trim().slice(0, 60), link_url: h.slice(0, 100), page_path: location.pathname });
     if (ev === "whatsapp_click" && !a.closest("#bookForm")) adsConversion("whatsapp");
     else if (ev === "phone_click") adsConversion("phone");
   });
@@ -175,8 +200,9 @@
       lines.push("• " + TXT.name + sep + v("#bf-name"));
       if (v("#bf-notes")) lines.push("• " + TXT.notes + sep + v("#bf-notes"));
       lines.push("", TXT.avail);
+      if (REF) lines.push("", refLine());
       var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(lines.join("\n"));
-      if (typeof window.gtag === "function") window.gtag("event", "booking_form_submit", { service: opt.value });
+      if (typeof window.gtag === "function") window.gtag("event", "booking_form_submit", { service: opt.value, lead_source: REF || "direct" });
       // Count the booking request in Google Ads, then open WhatsApp (never waits more than 0.8 s)
       var opened = false;
       var openWa = function () { if (opened) return; opened = true; window.location.href = url; };
