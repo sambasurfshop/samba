@@ -12,7 +12,7 @@
     estimate: "Total estimé", person: "personne", persons: "personnes", onRequest: "Sur demande", confirm: "Nous confirmons le prix sur WhatsApp",
     reviews: "avis Google", onGoogle: "sur Google", rated: function (r) { return "Note de " + r + " sur 5"; },
     more: "Lire la suite", less: "Réduire", review: "Avis Google", user: "Utilisateur Google",
-    ckMsg: "Nous utilisons des cookies Google Analytics et Google Ads pour mesurer notre site et nos annonces. Vous pouvez les accepter ou les refuser.",
+    ckMsg: "Cookies Google Analytics et Google Ads pour mesurer notre site et nos annonces.",
     ckAccept: "Accepter", ckReject: "Refuser", ckMore: "Politique de confidentialité", ckLink: "confidentialite.html", ckLabel: "Choix des cookies"
   } : {
     hi: "Hi Samba! I'd like to book:", date: "Date", flexible: "Flexible", time: "Time", people: "People",
@@ -20,7 +20,7 @@
     estimate: "Estimated total", person: "person", persons: "people", onRequest: "On request", confirm: "We'll confirm the price on WhatsApp",
     reviews: "Google reviews", onGoogle: "on Google", rated: function (r) { return "Rated " + r + " out of 5"; },
     more: "Read more", less: "Show less", review: "Google review", user: "Google user",
-    ckMsg: "We use Google Analytics and Google Ads cookies to measure our website and ads. You can accept or reject them.",
+    ckMsg: "We use Google Analytics and Google Ads cookies to measure our site and ads.",
     ckAccept: "Accept", ckReject: "Reject", ckMore: "Privacy policy", ckLink: "privacy.html", ckLabel: "Cookie choice"
   };
   function euro(n) { return IS_FR ? n + " €" : "€" + n; }
@@ -360,6 +360,14 @@
       var v = granted ? "granted" : "denied";
       if (typeof window.gtag === "function") window.gtag("consent", "update", { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
       var b = document.getElementById("ck"); if (b) b.parentNode.removeChild(b);
+      window.removeEventListener("resize", room);
+      document.documentElement.classList.remove("ck-on");
+    }
+    /* Keep the booking buttons free: the page and the WhatsApp button move up by the banner's height */
+    function room() {
+      var b = document.getElementById("ck"); if (!b) return;
+      document.documentElement.style.setProperty("--ck-h", b.offsetHeight + 12 + "px");
+      document.documentElement.classList.add("ck-on");
     }
     function show() {
       if (document.getElementById("ck")) return;
@@ -377,6 +385,7 @@
       btns.appendChild(no); btns.appendChild(yes);
       b.appendChild(p); b.appendChild(btns);
       document.body.appendChild(b);
+      room(); window.addEventListener("resize", room);
     }
     document.querySelectorAll("[data-consent-open]").forEach(function (l) {
       l.addEventListener("click", function (e) { e.preventDefault(); show(); });
