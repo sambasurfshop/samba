@@ -594,3 +594,8 @@ p{margin:0 0 1em}
   .hero__in{transition:transform .3s var(--ease)}
   .ck-on .hero__in{transform:translateY(calc(28px - var(--ck-h,0px)))}
 }
+/* Short phones: hide the intro text until the visitor answers, so the main booking button shows */
+@media (max-width:640px) and (max-height:719px){
+  .ck-on .hero__lede,.ck-on .phero__in>p:not(.eyebrow){display:none}
+  .ck-on .hero__in{transform:translateY(calc(0px - var(--ck-h,0px)))}
+}
