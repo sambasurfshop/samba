@@ -280,7 +280,7 @@ def footer(R):
    <div><h4>Surf lessons</h4><ul>{"".join(f'<li><a href="{lk(s["url"])}">{s["short"]}</a></li>' for s in SV)}<li><a href="{lk('surf-packages.html')}">Compare lessons</a></li></ul></div>
    <div><h4>Explore</h4><ul>{"".join(f'<li><a href="{lk(s["url"])}">{s["short"]}</a></li>' for s in AC)}<li><a href="{lk('learn-to-surf-taghazout.html')}">Learn to surf in Taghazout</a></li><li><a href="{lk('about.html')}">About us</a></li><li><a href="{lk('gallery.html')}">Gallery</a></li><li><a href="{lk('faq.html')}">FAQ</a></li></ul></div>
    <div><h4>Visit &amp; contact</h4><ul>
-    <li><a href="{MAPS}" target="_blank" rel="noopener">Samba Surf Shop<br>Taghazout, Agadir — Morocco</a></li>
+    <li><a href="{MAPS}" target="_blank" rel="noopener">Samba Surf Shop &amp; School<br>N° 0 Route Taghazoute 5 Quartier Tagh 80505<br>Taghazout 80022, Morocco</a></li>
     <li><a href="tel:+212689885266">{PHONE}</a></li>
     <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
     <li>Open daily · 9:00–22:00</li>
