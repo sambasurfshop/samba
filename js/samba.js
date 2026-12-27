@@ -95,17 +95,19 @@
     });
   }
 
-  /* Reveal on scroll */
-  var els = document.querySelectorAll(".rv-up");
-  if ("IntersectionObserver" in window) {
+  /* Reveal on scroll: large screens only, and only for blocks below the first screen.
+     On phones everything is visible at once, so nothing looks empty while scrolling. */
+  if ("IntersectionObserver" in window && window.matchMedia("(min-width: 901px)").matches &&
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var vh = window.innerHeight, later = [].filter.call(document.querySelectorAll(".rv-up"), function (el) {
+      return el.getBoundingClientRect().top > vh;
+    });
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
       });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    els.forEach(function (el) { io.observe(el); });
-  } else {
-    els.forEach(function (el) { el.classList.add("in"); });
+    });
+    later.forEach(function (el) { el.classList.add("wait"); io.observe(el); });
   }
 
   /* Sideways-scrolling strips: load their photos as soon as the strip is near the screen */

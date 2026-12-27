@@ -200,10 +200,9 @@ def head(R, path, title, desc, og_img="images/og-samba-surf-lesson.jpg", schema=
 <link rel="icon" type="image/png" sizes="32x32" href="{R}images/fav/samba-fav-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="{R}images/fav/samba-fav-192x192.png">
 <link rel="manifest" href="{R}site.webmanifest">
-{pre}<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="{R}css/samba.css?v=11">
+{pre}<link rel="preload" href="{R}assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{R}assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{R}css/samba.css?v=14">
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}
 gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500}});
 try{{var ck=JSON.parse(localStorage.getItem('samba_consent_v1')||'null');if(ck&&Date.now()-ck.t<15724800000){{var cv=ck.g?'granted':'denied';gtag('consent','update',{{ad_storage:cv,ad_user_data:cv,ad_personalization:cv,analytics_storage:cv}});}}}}catch(e){{}}
@@ -291,7 +290,7 @@ def footer(R):
  </div>
 </footer>
 <a class="wa" href="{wa("Hi Samba! I'd like to book a surf lesson.")}" target="_blank" rel="noopener" aria-label="Book on WhatsApp">{I['wa']}<span class="wa__txt">Book on WhatsApp</span><span class="wa__dot" aria-hidden="true"></span></a>
-<script src="{R}js/samba.js?v=14" defer></script>
+<script src="{R}js/samba.js?v=18" defer></script>
 </body>
 </html>
 '''

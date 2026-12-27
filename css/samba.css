@@ -2,6 +2,15 @@
    SAMBA SURF SHOP & SCHOOL — main stylesheet (2026 redesign)
    One small file, no frameworks. Edit the colours below.
    ========================================================= */
+/* ---------- Fonts (kept on our own site: no waiting for Google Fonts) ---------- */
+@font-face{font-family:"Inter";src:url(../assets/fonts/inter-latin-ext.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0100-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Inter";src:url(../assets/fonts/inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Bricolage Grotesque";src:url(../assets/fonts/bricolage-latin-ext.woff2) format("woff2");font-weight:700 800;font-display:swap;unicode-range:U+0100-0151,U+0154-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Bricolage Grotesque";src:url(../assets/fonts/bricolage-latin.woff2) format("woff2");font-weight:700 800;font-display:swap;unicode-range:U+0000-00FF,U+0152-0153,U+2000-206F,U+20AC,U+2212}
+/* Stand-in fonts with the same size, so the text does not jump when the real font arrives */
+@font-face{font-family:"Inter FB";src:local("Roboto"),local("Arial");size-adjust:107.6%;ascent-override:90%;descent-override:22.4%;line-gap-override:0%}
+@font-face{font-family:"Bricolage FB";src:local("Roboto Bold"),local("Roboto-Bold");font-weight:700 800;size-adjust:105.5%;ascent-override:88.2%;descent-override:25.6%;line-gap-override:0%}
+@font-face{font-family:"Bricolage FB2";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:700 800;size-adjust:99.4%;ascent-override:93.6%;descent-override:27.2%;line-gap-override:0%}
 :root{
   --orange:#F26A21;        /* brand orange (buttons, accents) */
   --orange-deep:#BF5300;   /* darker orange for text on light backgrounds */
@@ -17,8 +26,8 @@
   --radius-sm:12px;
   --shadow:0 18px 50px -20px rgba(20,17,15,.35);
   --shadow-sm:0 6px 20px -10px rgba(20,17,15,.25);
-  --font-display:"Bricolage Grotesque","Inter",system-ui,sans-serif;
-  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-display:"Bricolage Grotesque","Bricolage FB","Bricolage FB2","Inter",system-ui,sans-serif;
+  --font-body:"Inter","Inter FB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --wrap:1200px;
   --hdr:76px;
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -119,6 +128,9 @@ p{margin:0 0 1em}
 /* ---------- Hero ---------- */
 .hero{position:relative;min-height:max(640px,100svh);display:flex;align-items:flex-end;color:#fff;overflow:hidden;isolation:isolate}
 .hero__media{position:absolute;inset:0;z-index:-2}
+/* Tiny blurred preview, shown until the real photo has arrived */
+.hero__media--samba{background:url(data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADwBACdASocABMAPu1krFAppSQisBgIATAdiUAVHoIechCv7lD8NKxq8Np49nnjvOAA/rTHZJ85MsimxJRLsLhWCa2u/Dhtyi9Is/FglSI43fV6PAqVWQ6W9/u3fCyQRJmJf8SftaX9lBPwHmhoBqwBF0Aw3LSch2AMg4Zhi35mASZ7SFNY8LCyOE1BLAceQn+zACZaOshsUAAA) 60% center/cover}
+@media (max-width:900px) and (orientation:portrait){.hero__media--samba{background-image:url(data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAwBACdASoUABkAPu1qrVCppaQiqAqpMB2JYgAALm40HWSsuqozwDY258AA/t6Ju8gJLhIVZ2MF5m8H1qpXVcxbruxYr2qEWMFk8lfvGWoPWtfjOQl7q0Ee2ywPBwD+Bsf76sc9RZPuIAS/8B+UyNM/a5azh1RQ/G7OPaCzAyIe1SXj0UYrjbC/++gRwSFbBPLNxy+qUhGQaAAAAAA=)}}
 .hero__media img{width:100%;height:100%;object-fit:cover;object-position:60% center;animation:kenburns 22s ease-out both}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,17,15,.55) 0%,rgba(20,17,15,.1) 30%,rgba(20,17,15,.35) 55%,rgba(20,17,15,.9) 100%),linear-gradient(90deg,rgba(20,17,15,.55),transparent 70%)}
 .hero__in{padding:calc(var(--hdr) + 40px) 0 clamp(48px,8vw,96px)}
@@ -390,12 +402,11 @@ p{margin:0 0 1em}
 @keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.5);opacity:0}}
 
 /* ---------- Reveal animations ---------- */
-.js .rv-up{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.js .rv-up.in{opacity:1;transform:none}
-.js .rv-up[data-d="1"]{transition-delay:.08s}.js .rv-up[data-d="2"]{transition-delay:.16s}.js .rv-up[data-d="3"]{transition-delay:.24s}.js .rv-up[data-d="4"]{transition-delay:.32s}
-.hero .rv-in{animation:fadeUp 1s var(--ease) both}
-.hero .rv-in:nth-child(2){animation-delay:.12s}.hero .rv-in:nth-child(3){animation-delay:.24s}.hero .rv-in:nth-child(4){animation-delay:.36s}.hero .rv-in:nth-child(5){animation-delay:.48s}
-@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+/* Content is visible straight away. Only on large screens, blocks further down the page (class "wait", set by samba.js) slide in. */
+.rv-up.wait{opacity:0;transform:translateY(24px)}
+.rv-up.wait.in{opacity:1;transform:none;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.hero .rv-in{animation:riseIn .6s var(--ease) both}
+@keyframes riseIn{from{transform:translateY(16px)}to{transform:none}}
 
 /* ---------- Layout safety: grid/flex children may shrink below their content ---------- */
 .grid>*,.lessons-grid>*,.split>*,.book>*,.rv>*,.detail>*,.team>*,.fgrid>*,.ftr__top>*,.quotes>*,.ccards>*,.values>*,.inc>*,.facts>*,.steps>*,.hdr__in>*,.actions>*,.card__foot>*,.ticks li>*,.rv__src li>*{min-width:0}
@@ -468,7 +479,6 @@ p{margin:0 0 1em}
   .steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-inline:-18px;padding:4px 18px 16px;scrollbar-width:none}
   .steps::-webkit-scrollbar{display:none}
   .step{flex:0 0 80%;scroll-snap-align:start}
-  .js .steps .rv-up{opacity:1;transform:none}
   .ccards{grid-template-columns:1fr;gap:10px}
   .ccard{padding:16px 18px;display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:0;align-items:center}
   .ccard svg{grid-row:span 2;margin:0}
@@ -505,7 +515,7 @@ p{margin:0 0 1em}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .js .rv-up{opacity:1;transform:none}
+  .rv-up.wait{opacity:1;transform:none}
 }
 .menu-open .wa{display:none}
 

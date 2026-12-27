@@ -26,10 +26,9 @@
 <link href="../images/fav/samba-fav-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
 <link href="../images/fav/samba-fav-192x192.png" rel="apple-touch-icon" sizes="180x180"/>
 <link href="../site.webmanifest" rel="manifest"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="../css/samba.css?v=13" rel="stylesheet"/>
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link href="../css/samba.css?v=14" rel="stylesheet"/>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
 try{var ck=JSON.parse(localStorage.getItem('samba_consent_v1')||'null');if(ck&&Date.now()-ck.t<15724800000){var cv=ck.g?'granted':'denied';gtag('consent','update',{ad_storage:cv,ad_user_data:cv,ad_personalization:cv,analytics_storage:cv});}}catch(e){}
@@ -45,7 +44,7 @@ gtag('js',new Date());gtag('config','G-E30N6N1DLK');gtag('config','AW-1759529742
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="hdr">
 <div class="wrap hdr__in">
-<a aria-label="Samba Surf Shop &amp; School — accueil" class="logo" href="index.html"><img alt="Samba Surf Shop Taghazout" height="185" src="../images/samba-logo-sm.webp" width="440"/></a>
+<a aria-label="Samba Surf Shop &amp; School — accueil" class="logo" href="index.html"><img alt="Samba Surf Shop Taghazout" height="139" src="../images/samba-logo-330.webp" width="330"/></a>
 <nav aria-label="Principal" class="nav">
 <div class="dd"><button aria-haspopup="true" type="button">Cours de surf <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="dd__panel"><a href="cours/cours-de-surf-debutant.html"><strong>Cours collectifs débutants</strong><small>Petits groupes, tout le matériel inclus</small></a><a href="cours/cours-de-surf-intermediaire.html"><strong>Cours intermédiaires</strong><small>De la mousse aux vagues vertes</small></a><a href="cours/cours-de-surf-prive.html"><strong>Cours particuliers (1:1)</strong><small>Un moniteur rien que pour vous</small></a><a href="cours/cours-de-surf-prive-groupe.html"><strong>Cours privés en groupe</strong><small>Couples, familles et amis</small></a><a href="cours/surf-guiding.html"><strong>Surf guiding</strong><small>Les meilleurs spots du jour avec un local</small></a><a class="dd__all" href="cours-de-surf-taghazout.html">Comparer tous les cours de surf →</a></div></div>
 <div class="dd"><button aria-haspopup="true" type="button">Activités <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></button><div class="dd__panel"><a href="activites/sandboard-dunes-coucher-de-soleil.html"><strong>Sandboard</strong><small>Dunes, thé et coucher de soleil</small></a><a href="activites/paradise-valley.html"><strong>Paradise Valley</strong><small>Piscines naturelles, palmiers et sauts</small></a><a href="activites/cours-surf-skate.html"><strong>Surf skate</strong><small>Travaillez votre surf sur terre</small></a><a class="dd__all" href="activites.html">Toutes les activités →</a></div></div>
@@ -130,7 +129,7 @@ gtag('js',new Date());gtag('config','G-E30N6N1DLK');gtag('config','AW-1759529742
 <div class="wrap">
 <div class="ftr__top">
 <div class="ftr__brand">
-<img alt="Samba Surf Shop Taghazout" height="185" loading="lazy" src="../images/samba-logo-sm.webp" width="440"/>
+<img alt="Samba Surf Shop Taghazout" height="139" loading="lazy" src="../images/samba-logo-330.webp" width="330"/>
 <p>École et boutique de surf tenues par une équipe locale à Taghazout, au Maroc. Des cours pour tous les niveaux, la location de planches et des aventures au-delà des vagues.</p>
 <div class="social">
 <a aria-label="Samba Surf sur Instagram" href="https://www.instagram.com/sambasurfshop" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1"></circle></svg></a>
@@ -153,6 +152,6 @@ gtag('js',new Date());gtag('config','G-E30N6N1DLK');gtag('config','AW-1759529742
 </div>
 </footer>
 <a aria-label="Réserver sur WhatsApp" class="wa" href="https://wa.me/212689885266?text=Bonjour%20Samba%20%21%20Je%20souhaite%20r%C3%A9server%20un%20cours%20de%20surf." rel="noopener" target="_blank"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zm8.41-18.3A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.48-8.4z"></path></svg><span class="wa__txt">Réserver sur WhatsApp</span><span aria-hidden="true" class="wa__dot"></span></a>
-<script defer="" src="../js/samba.js?v=17"></script>
+<script defer="" src="../js/samba.js?v=18"></script>
 </body>
 </html>
